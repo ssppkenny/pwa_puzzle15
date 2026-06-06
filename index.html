@@ -14,7 +14,7 @@
     <div id="app"></div>
     <script src="/js/compiled/app.js"></script>
     <script>
-      if ('serviceWorker' in navigator) {
+      if ('serviceWorker' in navigator && !window.__shadow_require__) {
         window.addEventListener('load', () => {
           navigator.serviceWorker.register('/service-worker.js');
         });

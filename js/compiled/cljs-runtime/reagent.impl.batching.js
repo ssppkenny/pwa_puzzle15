@@ -10,21 +10,21 @@ reagent.impl.batching.fake_raf = (function reagent$impl$batching$fake_raf(f){
 return setTimeout(f,(16));
 });
 reagent.impl.batching.next_tick = (((!(reagent.impl.util.is_client)))?reagent.impl.batching.fake_raf:(function (){var w = window;
-return (function (){var or__5045__auto__ = w.requestAnimationFrame;
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+return (function (){var or__5142__auto__ = w.requestAnimationFrame;
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
-var or__5045__auto____$1 = w.webkitRequestAnimationFrame;
-if(cljs.core.truth_(or__5045__auto____$1)){
-return or__5045__auto____$1;
+var or__5142__auto____$1 = w.webkitRequestAnimationFrame;
+if(cljs.core.truth_(or__5142__auto____$1)){
+return or__5142__auto____$1;
 } else {
-var or__5045__auto____$2 = w.mozRequestAnimationFrame;
-if(cljs.core.truth_(or__5045__auto____$2)){
-return or__5045__auto____$2;
+var or__5142__auto____$2 = w.mozRequestAnimationFrame;
+if(cljs.core.truth_(or__5142__auto____$2)){
+return or__5142__auto____$2;
 } else {
-var or__5045__auto____$3 = w.msRequestAnimationFrame;
-if(cljs.core.truth_(or__5045__auto____$3)){
-return or__5045__auto____$3;
+var or__5142__auto____$3 = w.msRequestAnimationFrame;
+if(cljs.core.truth_(or__5142__auto____$3)){
+return or__5142__auto____$3;
 } else {
 return reagent.impl.batching.fake_raf;
 }
@@ -39,18 +39,18 @@ return (c1.cljsMountOrder - c2.cljsMountOrder);
 reagent.impl.batching.run_queue = (function reagent$impl$batching$run_queue(a){
 a.sort(reagent.impl.batching.compare_mount_order);
 
-var n__5636__auto__ = a.length;
+var n__5741__auto__ = a.length;
 var i = (0);
 while(true){
-if((i < n__5636__auto__)){
-var c_10030 = (a[i]);
-if(c_10030.cljsIsDirty === true){
-c_10030.forceUpdate();
+if((i < n__5741__auto__)){
+var c_20810 = (a[i]);
+if(c_20810.cljsIsDirty === true){
+c_20810.forceUpdate();
 } else {
 }
 
-var G__10031 = (i + (1));
-i = G__10031;
+var G__20815 = (i + (1));
+i = G__20815;
 continue;
 } else {
 return null;
@@ -65,15 +65,15 @@ return null;
 });
 }
 reagent.impl.batching.run_funs = (function reagent$impl$batching$run_funs(fs){
-var n__5636__auto__ = fs.length;
+var n__5741__auto__ = fs.length;
 var i = (0);
 while(true){
-if((i < n__5636__auto__)){
-var fexpr__9938_10032 = (fs[i]);
-(fexpr__9938_10032.cljs$core$IFn$_invoke$arity$0 ? fexpr__9938_10032.cljs$core$IFn$_invoke$arity$0() : fexpr__9938_10032.call(null));
+if((i < n__5741__auto__)){
+var fexpr__20706_20818 = (fs[i]);
+(fexpr__20706_20818.cljs$core$IFn$_invoke$arity$0 ? fexpr__20706_20818.cljs$core$IFn$_invoke$arity$0() : fexpr__20706_20818.call(null));
 
-var G__10033 = (i + (1));
-i = G__10033;
+var G__20819 = (i + (1));
+i = G__20819;
 continue;
 } else {
 return null;
@@ -84,7 +84,7 @@ break;
 reagent.impl.batching.enqueue = (function reagent$impl$batching$enqueue(queue,fs,f){
 if(cljs.core.truth_(f)){
 } else {
-throw (new Error(["Assert failed: ",["Enqueued function"," must not be nil"].join(''),"\n","f"].join('')));
+throw (new Error((""+"Assert failed: "+cljs.core.str.cljs$core$IFn$_invoke$arity$1((""+"Enqueued function"+" must not be nil"))+"\n"+"f")));
 }
 
 fs.push(f);
@@ -101,11 +101,11 @@ this.scheduled_QMARK_ = scheduled_QMARK_;
 (reagent.impl.batching.RenderQueue.prototype.flush_after_render = (function (){
 var self__ = this;
 var this$ = this;
-var temp__5808__auto__ = this$.afterRender;
-if((temp__5808__auto__ == null)){
+var temp__5829__auto__ = this$.afterRender;
+if((temp__5829__auto__ == null)){
 return null;
 } else {
-var fs = temp__5808__auto__;
+var fs = temp__5829__auto__;
 (this$.afterRender = null);
 
 return reagent.impl.batching.run_funs(fs);
@@ -131,21 +131,21 @@ return null;
 } else {
 (self__.scheduled_QMARK_ = true);
 
-var G__9945 = (function (){
+var G__20729 = (function (){
 return this$.run_queues();
 });
-return (reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1 ? reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1(G__9945) : reagent.impl.batching.next_tick.call(null,G__9945));
+return (reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1 ? reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1(G__20729) : reagent.impl.batching.next_tick.call(null,G__20729));
 }
 }));
 
 (reagent.impl.batching.RenderQueue.prototype.flush_before_flush = (function (){
 var self__ = this;
 var this$ = this;
-var temp__5808__auto__ = this$.beforeFlush;
-if((temp__5808__auto__ == null)){
+var temp__5829__auto__ = this$.beforeFlush;
+if((temp__5829__auto__ == null)){
 return null;
 } else {
-var fs = temp__5808__auto__;
+var fs = temp__5829__auto__;
 (this$.beforeFlush = null);
 
 return reagent.impl.batching.run_funs(fs);
@@ -197,11 +197,11 @@ return reagent.impl.batching.enqueue(this$,this$.afterRender,f);
 (reagent.impl.batching.RenderQueue.prototype.flush_render = (function (){
 var self__ = this;
 var this$ = this;
-var temp__5808__auto__ = this$.componentQueue;
-if((temp__5808__auto__ == null)){
+var temp__5829__auto__ = this$.componentQueue;
+if((temp__5829__auto__ == null)){
 return null;
 } else {
-var fs = temp__5808__auto__;
+var fs = temp__5829__auto__;
 (this$.componentQueue = null);
 
 return reagent.impl.batching.run_queue(fs);
@@ -216,8 +216,8 @@ return new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMP
 
 (reagent.impl.batching.RenderQueue.cljs$lang$ctorStr = "reagent.impl.batching/RenderQueue");
 
-(reagent.impl.batching.RenderQueue.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"reagent.impl.batching/RenderQueue");
+(reagent.impl.batching.RenderQueue.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"reagent.impl.batching/RenderQueue");
 }));
 
 /**

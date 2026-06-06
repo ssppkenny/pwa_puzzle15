@@ -76,8 +76,8 @@ return re_frame.router.dispatch_sync(event);
  *   
  */
 re_frame.core.reg_event_db = (function re_frame$core$reg_event_db(var_args){
-var G__13167 = arguments.length;
-switch (G__13167) {
+var G__24744 = arguments.length;
+switch (G__24744) {
 case 2:
 return re_frame.core.reg_event_db.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(arguments[(1)]));
 
@@ -87,7 +87,7 @@ return re_frame.core.reg_event_db.cljs$core$IFn$_invoke$arity$3((arguments[(0)])
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -132,8 +132,8 @@ return re_frame.events.register(id,new cljs.core.PersistentVector(null, 5, 5, cl
  *   
  */
 re_frame.core.reg_event_fx = (function re_frame$core$reg_event_fx(var_args){
-var G__13202 = arguments.length;
-switch (G__13202) {
+var G__24779 = arguments.length;
+switch (G__24779) {
 case 2:
 return re_frame.core.reg_event_fx.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(arguments[(1)]));
 
@@ -143,7 +143,7 @@ return re_frame.core.reg_event_fx.cljs$core$IFn$_invoke$arity$3((arguments[(0)])
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -185,8 +185,8 @@ return re_frame.events.register(id,new cljs.core.PersistentVector(null, 5, 5, cl
  *   
  */
 re_frame.core.reg_event_ctx = (function re_frame$core$reg_event_ctx(var_args){
-var G__13226 = arguments.length;
-switch (G__13226) {
+var G__24822 = arguments.length;
+switch (G__24822) {
 case 2:
 return re_frame.core.reg_event_ctx.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(arguments[(1)]));
 
@@ -196,7 +196,7 @@ return re_frame.core.reg_event_ctx.cljs$core$IFn$_invoke$arity$3((arguments[(0)]
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -221,8 +221,8 @@ return re_frame.events.register(id,new cljs.core.PersistentVector(null, 5, 5, cl
  *   console if it finds no matching registration.
  */
 re_frame.core.clear_event = (function re_frame$core$clear_event(var_args){
-var G__13231 = arguments.length;
-switch (G__13231) {
+var G__24876 = arguments.length;
+switch (G__24876) {
 case 0:
 return re_frame.core.clear_event.cljs$core$IFn$_invoke$arity$0();
 
@@ -232,7 +232,7 @@ return re_frame.core.clear_event.cljs$core$IFn$_invoke$arity$1((arguments[(0)]))
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -496,23 +496,23 @@ return re_frame.registrar.clear_handlers.cljs$core$IFn$_invoke$arity$2(re_frame.
  *   
  */
 re_frame.core.reg_sub = (function re_frame$core$reg_sub(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13373 = arguments.length;
-var i__5770__auto___13374 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___25207 = arguments.length;
+var i__5877__auto___25208 = (0);
 while(true){
-if((i__5770__auto___13374 < len__5769__auto___13373)){
-args__5775__auto__.push((arguments[i__5770__auto___13374]));
+if((i__5877__auto___25208 < len__5876__auto___25207)){
+args__5882__auto__.push((arguments[i__5877__auto___25208]));
 
-var G__13375 = (i__5770__auto___13374 + (1));
-i__5770__auto___13374 = G__13375;
+var G__25209 = (i__5877__auto___25208 + (1));
+i__5877__auto___25208 = G__25209;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((1) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((1)),(0),null)):null);
-return re_frame.core.reg_sub.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((1) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((1)),(0),null)):null);
+return re_frame.core.reg_sub.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5883__auto__);
 });
 
 (re_frame.core.reg_sub.cljs$core$IFn$_invoke$arity$variadic = (function (query_id,args){
@@ -522,11 +522,11 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$3(re_frame.subs.reg_sub,query
 (re_frame.core.reg_sub.cljs$lang$maxFixedArity = (1));
 
 /** @this {Function} */
-(re_frame.core.reg_sub.cljs$lang$applyTo = (function (seq13236){
-var G__13237 = cljs.core.first(seq13236);
-var seq13236__$1 = cljs.core.next(seq13236);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13237,seq13236__$1);
+(re_frame.core.reg_sub.cljs$lang$applyTo = (function (seq24934){
+var G__24939 = cljs.core.first(seq24934);
+var seq24934__$1 = cljs.core.next(seq24934);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__24939,seq24934__$1);
 }));
 
 /**
@@ -591,8 +591,8 @@ return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13237,seq13236
  *   
  */
 re_frame.core.subscribe = (function re_frame$core$subscribe(var_args){
-var G__13243 = arguments.length;
-switch (G__13243) {
+var G__25004 = arguments.length;
+switch (G__25004) {
 case 1:
 return re_frame.core.subscribe.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -602,7 +602,7 @@ return re_frame.core.subscribe.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(a
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -629,8 +629,8 @@ return re_frame.subs.subscribe.cljs$core$IFn$_invoke$arity$2(query,dynv);
  *   NOTE: Depending on the usecase, it may be necessary to call `clear-subscription-cache!` afterwards
  */
 re_frame.core.clear_sub = (function re_frame$core$clear_sub(var_args){
-var G__13250 = arguments.length;
-switch (G__13250) {
+var G__25061 = arguments.length;
+switch (G__25061) {
 case 0:
 return re_frame.core.clear_sub.cljs$core$IFn$_invoke$arity$0();
 
@@ -640,7 +640,7 @@ return re_frame.core.clear_sub.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -716,8 +716,8 @@ return re_frame.fx.reg_fx(id,handler);
  *   
  */
 re_frame.core.clear_fx = (function re_frame$core$clear_fx(var_args){
-var G__13260 = arguments.length;
-switch (G__13260) {
+var G__25118 = arguments.length;
+switch (G__25118) {
 case 0:
 return re_frame.core.clear_fx.cljs$core$IFn$_invoke$arity$0();
 
@@ -727,7 +727,7 @@ return re_frame.core.clear_fx.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -816,8 +816,8 @@ return re_frame.cofx.reg_cofx(id,handler);
  *   
  */
 re_frame.core.inject_cofx = (function re_frame$core$inject_cofx(var_args){
-var G__13265 = arguments.length;
-switch (G__13265) {
+var G__25120 = arguments.length;
+switch (G__25120) {
 case 1:
 return re_frame.core.inject_cofx.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -827,7 +827,7 @@ return re_frame.core.inject_cofx.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -852,8 +852,8 @@ return re_frame.cofx.inject_cofx.cljs$core$IFn$_invoke$arity$2(id,value);
  *   console if it finds no matching registration.
  */
 re_frame.core.clear_cofx = (function re_frame$core$clear_cofx(var_args){
-var G__13268 = arguments.length;
-switch (G__13268) {
+var G__25130 = arguments.length;
+switch (G__25130) {
 case 0:
 return re_frame.core.clear_cofx.cljs$core$IFn$_invoke$arity$0();
 
@@ -863,7 +863,7 @@ return re_frame.core.clear_cofx.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -970,23 +970,23 @@ re_frame.core.debug = re_frame.std_interceptors.debug;
  *   
  */
 re_frame.core.path = (function re_frame$core$path(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13384 = arguments.length;
-var i__5770__auto___13385 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___25223 = arguments.length;
+var i__5877__auto___25224 = (0);
 while(true){
-if((i__5770__auto___13385 < len__5769__auto___13384)){
-args__5775__auto__.push((arguments[i__5770__auto___13385]));
+if((i__5877__auto___25224 < len__5876__auto___25223)){
+args__5882__auto__.push((arguments[i__5877__auto___25224]));
 
-var G__13386 = (i__5770__auto___13385 + (1));
-i__5770__auto___13385 = G__13386;
+var G__25225 = (i__5877__auto___25224 + (1));
+i__5877__auto___25224 = G__25225;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((0) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((0)),(0),null)):null);
-return re_frame.core.path.cljs$core$IFn$_invoke$arity$variadic(argseq__5776__auto__);
+var argseq__5883__auto__ = ((((0) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((0)),(0),null)):null);
+return re_frame.core.path.cljs$core$IFn$_invoke$arity$variadic(argseq__5883__auto__);
 });
 
 (re_frame.core.path.cljs$core$IFn$_invoke$arity$variadic = (function (args){
@@ -996,9 +996,9 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(re_frame.std_interceptors.p
 (re_frame.core.path.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(re_frame.core.path.cljs$lang$applyTo = (function (seq13274){
-var self__5755__auto__ = this;
-return self__5755__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq13274));
+(re_frame.core.path.cljs$lang$applyTo = (function (seq25144){
+var self__5862__auto__ = this;
+return self__5862__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq25144));
 }));
 
 /**
@@ -1161,23 +1161,23 @@ return re_frame.std_interceptors.after(f);
  *   
  */
 re_frame.core.on_changes = (function re_frame$core$on_changes(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13387 = arguments.length;
-var i__5770__auto___13388 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___25233 = arguments.length;
+var i__5877__auto___25234 = (0);
 while(true){
-if((i__5770__auto___13388 < len__5769__auto___13387)){
-args__5775__auto__.push((arguments[i__5770__auto___13388]));
+if((i__5877__auto___25234 < len__5876__auto___25233)){
+args__5882__auto__.push((arguments[i__5877__auto___25234]));
 
-var G__13389 = (i__5770__auto___13388 + (1));
-i__5770__auto___13388 = G__13389;
+var G__25235 = (i__5877__auto___25234 + (1));
+i__5877__auto___25234 = G__25235;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((2) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((2)),(0),null)):null);
-return re_frame.core.on_changes.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((2) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((2)),(0),null)):null);
+return re_frame.core.on_changes.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5883__auto__);
 });
 
 (re_frame.core.on_changes.cljs$core$IFn$_invoke$arity$variadic = (function (f,out_path,in_paths){
@@ -1187,13 +1187,13 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$4(re_frame.std_interceptors.o
 (re_frame.core.on_changes.cljs$lang$maxFixedArity = (2));
 
 /** @this {Function} */
-(re_frame.core.on_changes.cljs$lang$applyTo = (function (seq13284){
-var G__13285 = cljs.core.first(seq13284);
-var seq13284__$1 = cljs.core.next(seq13284);
-var G__13286 = cljs.core.first(seq13284__$1);
-var seq13284__$2 = cljs.core.next(seq13284__$1);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13285,G__13286,seq13284__$2);
+(re_frame.core.on_changes.cljs$lang$applyTo = (function (seq25148){
+var G__25149 = cljs.core.first(seq25148);
+var seq25148__$1 = cljs.core.next(seq25148);
+var G__25150 = cljs.core.first(seq25148__$1);
+var seq25148__$2 = cljs.core.next(seq25148__$1);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__25149,G__25150,seq25148__$2);
 }));
 
 /**
@@ -1229,8 +1229,8 @@ return re_frame.settings.reg_global_interceptor(interceptor);
  *   console if it finds no matching registration.
  */
 re_frame.core.clear_global_interceptor = (function re_frame$core$clear_global_interceptor(var_args){
-var G__13296 = arguments.length;
-switch (G__13296) {
+var G__25154 = arguments.length;
+switch (G__25154) {
 case 0:
 return re_frame.core.clear_global_interceptor.cljs$core$IFn$_invoke$arity$0();
 
@@ -1240,7 +1240,7 @@ return re_frame.core.clear_global_interceptor.cljs$core$IFn$_invoke$arity$1((arg
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -1291,41 +1291,41 @@ return re_frame.settings.clear_global_interceptors.cljs$core$IFn$_invoke$arity$1
  *    and `assoc-effect`
  */
 re_frame.core.__GT_interceptor = (function re_frame$core$__GT_interceptor(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13397 = arguments.length;
-var i__5770__auto___13398 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___25243 = arguments.length;
+var i__5877__auto___25244 = (0);
 while(true){
-if((i__5770__auto___13398 < len__5769__auto___13397)){
-args__5775__auto__.push((arguments[i__5770__auto___13398]));
+if((i__5877__auto___25244 < len__5876__auto___25243)){
+args__5882__auto__.push((arguments[i__5877__auto___25244]));
 
-var G__13399 = (i__5770__auto___13398 + (1));
-i__5770__auto___13398 = G__13399;
+var G__25245 = (i__5877__auto___25244 + (1));
+i__5877__auto___25244 = G__25245;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((0) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((0)),(0),null)):null);
-return re_frame.core.__GT_interceptor.cljs$core$IFn$_invoke$arity$variadic(argseq__5776__auto__);
+var argseq__5883__auto__ = ((((0) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((0)),(0),null)):null);
+return re_frame.core.__GT_interceptor.cljs$core$IFn$_invoke$arity$variadic(argseq__5883__auto__);
 });
 
-(re_frame.core.__GT_interceptor.cljs$core$IFn$_invoke$arity$variadic = (function (p__13302){
-var map__13303 = p__13302;
-var map__13303__$1 = cljs.core.__destructure_map(map__13303);
-var m = map__13303__$1;
-var id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__13303__$1,new cljs.core.Keyword(null,"id","id",-1388402092));
-var before = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__13303__$1,new cljs.core.Keyword(null,"before","before",-1633692388));
-var after = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__13303__$1,new cljs.core.Keyword(null,"after","after",594996914));
+(re_frame.core.__GT_interceptor.cljs$core$IFn$_invoke$arity$variadic = (function (p__25164){
+var map__25165 = p__25164;
+var map__25165__$1 = cljs.core.__destructure_map(map__25165);
+var m = map__25165__$1;
+var id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__25165__$1,new cljs.core.Keyword(null,"id","id",-1388402092));
+var before = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__25165__$1,new cljs.core.Keyword(null,"before","before",-1633692388));
+var after = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__25165__$1,new cljs.core.Keyword(null,"after","after",594996914));
 return re_frame.utils.apply_kw.cljs$core$IFn$_invoke$arity$variadic(re_frame.interceptor.__GT_interceptor,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([m], 0));
 }));
 
 (re_frame.core.__GT_interceptor.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(re_frame.core.__GT_interceptor.cljs$lang$applyTo = (function (seq13301){
-var self__5755__auto__ = this;
-return self__5755__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq13301));
+(re_frame.core.__GT_interceptor.cljs$lang$applyTo = (function (seq25163){
+var self__5862__auto__ = this;
+return self__5862__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq25163));
 }));
 
 /**
@@ -1338,8 +1338,8 @@ return self__5755__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq
  * `nil` if `key` is not present.
  */
 re_frame.core.get_coeffect = (function re_frame$core$get_coeffect(var_args){
-var G__13305 = arguments.length;
-switch (G__13305) {
+var G__25167 = arguments.length;
+switch (G__25167) {
 case 1:
 return re_frame.core.get_coeffect.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -1353,7 +1353,7 @@ return re_frame.core.get_coeffect.cljs$core$IFn$_invoke$arity$3((arguments[(0)])
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -1390,8 +1390,8 @@ return re_frame.interceptor.assoc_coeffect(context,key,value);
  * `nil` if `key` is not present.
  */
 re_frame.core.get_effect = (function re_frame$core$get_effect(var_args){
-var G__13314 = arguments.length;
-switch (G__13314) {
+var G__25170 = arguments.length;
+switch (G__25170) {
 case 1:
 return re_frame.core.get_effect.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -1405,7 +1405,7 @@ return re_frame.core.get_effect.cljs$core$IFn$_invoke$arity$3((arguments[(0)]),(
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -1487,23 +1487,23 @@ return re_frame.loggers.set_loggers_BANG_(new_loggers);
  *   
  */
 re_frame.core.console = (function re_frame$core$console(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13406 = arguments.length;
-var i__5770__auto___13407 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___25259 = arguments.length;
+var i__5877__auto___25260 = (0);
 while(true){
-if((i__5770__auto___13407 < len__5769__auto___13406)){
-args__5775__auto__.push((arguments[i__5770__auto___13407]));
+if((i__5877__auto___25260 < len__5876__auto___25259)){
+args__5882__auto__.push((arguments[i__5877__auto___25260]));
 
-var G__13409 = (i__5770__auto___13407 + (1));
-i__5770__auto___13407 = G__13409;
+var G__25261 = (i__5877__auto___25260 + (1));
+i__5877__auto___25260 = G__25261;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((1) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((1)),(0),null)):null);
-return re_frame.core.console.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((1) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((1)),(0),null)):null);
+return re_frame.core.console.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5883__auto__);
 });
 
 (re_frame.core.console.cljs$core$IFn$_invoke$arity$variadic = (function (level,args){
@@ -1513,11 +1513,11 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$3(re_frame.loggers.console,le
 (re_frame.core.console.cljs$lang$maxFixedArity = (1));
 
 /** @this {Function} */
-(re_frame.core.console.cljs$lang$applyTo = (function (seq13320){
-var G__13321 = cljs.core.first(seq13320);
-var seq13320__$1 = cljs.core.next(seq13320);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13321,seq13320__$1);
+(re_frame.core.console.cljs$lang$applyTo = (function (seq25171){
+var G__25172 = cljs.core.first(seq25171);
+var seq25171__$1 = cljs.core.next(seq25171);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__25172,seq25171__$1);
 }));
 
 /**
@@ -1534,55 +1534,55 @@ var handlers = cljs.core.deref(re_frame.registrar.kind__GT_id__GT_handler);
 var app_db = cljs.core.deref(re_frame.db.app_db);
 var subs_cache = cljs.core.deref(re_frame.subs.query__GT_reaction);
 return (function (){
-var original_subs_13412 = cljs.core.set(cljs.core.vals(subs_cache));
-var current_subs_13413 = cljs.core.set(cljs.core.vals(cljs.core.deref(re_frame.subs.query__GT_reaction)));
-var seq__13326_13414 = cljs.core.seq(clojure.set.difference.cljs$core$IFn$_invoke$arity$2(current_subs_13413,original_subs_13412));
-var chunk__13327_13415 = null;
-var count__13328_13416 = (0);
-var i__13329_13417 = (0);
+var original_subs_25270 = cljs.core.set(cljs.core.vals(subs_cache));
+var current_subs_25271 = cljs.core.set(cljs.core.vals(cljs.core.deref(re_frame.subs.query__GT_reaction)));
+var seq__25175_25272 = cljs.core.seq(clojure.set.difference.cljs$core$IFn$_invoke$arity$2(current_subs_25271,original_subs_25270));
+var chunk__25176_25273 = null;
+var count__25177_25274 = (0);
+var i__25178_25275 = (0);
 while(true){
-if((i__13329_13417 < count__13328_13416)){
-var sub_13420 = chunk__13327_13415.cljs$core$IIndexed$_nth$arity$2(null,i__13329_13417);
-re_frame.interop.dispose_BANG_(sub_13420);
+if((i__25178_25275 < count__25177_25274)){
+var sub_25276 = chunk__25176_25273.cljs$core$IIndexed$_nth$arity$2(null,i__25178_25275);
+re_frame.interop.dispose_BANG_(sub_25276);
 
 
-var G__13421 = seq__13326_13414;
-var G__13422 = chunk__13327_13415;
-var G__13423 = count__13328_13416;
-var G__13424 = (i__13329_13417 + (1));
-seq__13326_13414 = G__13421;
-chunk__13327_13415 = G__13422;
-count__13328_13416 = G__13423;
-i__13329_13417 = G__13424;
+var G__25277 = seq__25175_25272;
+var G__25278 = chunk__25176_25273;
+var G__25279 = count__25177_25274;
+var G__25280 = (i__25178_25275 + (1));
+seq__25175_25272 = G__25277;
+chunk__25176_25273 = G__25278;
+count__25177_25274 = G__25279;
+i__25178_25275 = G__25280;
 continue;
 } else {
-var temp__5804__auto___13425 = cljs.core.seq(seq__13326_13414);
-if(temp__5804__auto___13425){
-var seq__13326_13426__$1 = temp__5804__auto___13425;
-if(cljs.core.chunked_seq_QMARK_(seq__13326_13426__$1)){
-var c__5568__auto___13427 = cljs.core.chunk_first(seq__13326_13426__$1);
-var G__13428 = cljs.core.chunk_rest(seq__13326_13426__$1);
-var G__13429 = c__5568__auto___13427;
-var G__13430 = cljs.core.count(c__5568__auto___13427);
-var G__13431 = (0);
-seq__13326_13414 = G__13428;
-chunk__13327_13415 = G__13429;
-count__13328_13416 = G__13430;
-i__13329_13417 = G__13431;
+var temp__5825__auto___25281 = cljs.core.seq(seq__25175_25272);
+if(temp__5825__auto___25281){
+var seq__25175_25283__$1 = temp__5825__auto___25281;
+if(cljs.core.chunked_seq_QMARK_(seq__25175_25283__$1)){
+var c__5673__auto___25284 = cljs.core.chunk_first(seq__25175_25283__$1);
+var G__25285 = cljs.core.chunk_rest(seq__25175_25283__$1);
+var G__25286 = c__5673__auto___25284;
+var G__25287 = cljs.core.count(c__5673__auto___25284);
+var G__25288 = (0);
+seq__25175_25272 = G__25285;
+chunk__25176_25273 = G__25286;
+count__25177_25274 = G__25287;
+i__25178_25275 = G__25288;
 continue;
 } else {
-var sub_13432 = cljs.core.first(seq__13326_13426__$1);
-re_frame.interop.dispose_BANG_(sub_13432);
+var sub_25289 = cljs.core.first(seq__25175_25283__$1);
+re_frame.interop.dispose_BANG_(sub_25289);
 
 
-var G__13433 = cljs.core.next(seq__13326_13426__$1);
-var G__13434 = null;
-var G__13435 = (0);
-var G__13436 = (0);
-seq__13326_13414 = G__13433;
-chunk__13327_13415 = G__13434;
-count__13328_13416 = G__13435;
-i__13329_13417 = G__13436;
+var G__25291 = cljs.core.next(seq__25175_25283__$1);
+var G__25292 = null;
+var G__25293 = (0);
+var G__25294 = (0);
+seq__25175_25272 = G__25291;
+chunk__25176_25273 = G__25292;
+count__25177_25274 = G__25293;
+i__25178_25275 = G__25294;
 continue;
 }
 } else {
@@ -1624,8 +1624,8 @@ return re_frame.router.event_queue.re_frame$router$IEventQueue$purge$arity$1(nul
  *   
  */
 re_frame.core.add_post_event_callback = (function re_frame$core$add_post_event_callback(var_args){
-var G__13343 = arguments.length;
-switch (G__13343) {
+var G__25181 = arguments.length;
+switch (G__25181) {
 case 1:
 return re_frame.core.add_post_event_callback.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -1635,7 +1635,7 @@ return re_frame.core.add_post_event_callback.cljs$core$IFn$_invoke$arity$2((argu
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -1662,27 +1662,27 @@ return re_frame.router.event_queue.re_frame$router$IEventQueue$remove_post_event
  * Deprecated. Use `reg-event-db` instead.
  */
 re_frame.core.register_handler = (function re_frame$core$register_handler(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13446 = arguments.length;
-var i__5770__auto___13447 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___25297 = arguments.length;
+var i__5877__auto___25298 = (0);
 while(true){
-if((i__5770__auto___13447 < len__5769__auto___13446)){
-args__5775__auto__.push((arguments[i__5770__auto___13447]));
+if((i__5877__auto___25298 < len__5876__auto___25297)){
+args__5882__auto__.push((arguments[i__5877__auto___25298]));
 
-var G__13448 = (i__5770__auto___13447 + (1));
-i__5770__auto___13447 = G__13448;
+var G__25299 = (i__5877__auto___25298 + (1));
+i__5877__auto___25298 = G__25299;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((0) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((0)),(0),null)):null);
-return re_frame.core.register_handler.cljs$core$IFn$_invoke$arity$variadic(argseq__5776__auto__);
+var argseq__5883__auto__ = ((((0) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((0)),(0),null)):null);
+return re_frame.core.register_handler.cljs$core$IFn$_invoke$arity$variadic(argseq__5883__auto__);
 });
 
 (re_frame.core.register_handler.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-re_frame.core.console.cljs$core$IFn$_invoke$arity$variadic(new cljs.core.Keyword(null,"warn","warn",-436710552),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["re-frame: \"register-handler\" has been renamed \"reg-event-db\" (look for registration of ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.first(args)),")"], 0));
+re_frame.core.console.cljs$core$IFn$_invoke$arity$variadic(new cljs.core.Keyword(null,"warn","warn",-436710552),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["re-frame: \"register-handler\" has been renamed \"reg-event-db\" (look for registration of ",(""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.first(args))),")"], 0));
 
 return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(re_frame.core.reg_event_db,args);
 }));
@@ -1690,36 +1690,36 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(re_frame.core.reg_event_db,
 (re_frame.core.register_handler.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(re_frame.core.register_handler.cljs$lang$applyTo = (function (seq13348){
-var self__5755__auto__ = this;
-return self__5755__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq13348));
+(re_frame.core.register_handler.cljs$lang$applyTo = (function (seq25182){
+var self__5862__auto__ = this;
+return self__5862__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq25182));
 }));
 
 /**
  * Deprecated. Use `reg-sub-raw` instead.
  */
 re_frame.core.register_sub = (function re_frame$core$register_sub(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13449 = arguments.length;
-var i__5770__auto___13450 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___25300 = arguments.length;
+var i__5877__auto___25301 = (0);
 while(true){
-if((i__5770__auto___13450 < len__5769__auto___13449)){
-args__5775__auto__.push((arguments[i__5770__auto___13450]));
+if((i__5877__auto___25301 < len__5876__auto___25300)){
+args__5882__auto__.push((arguments[i__5877__auto___25301]));
 
-var G__13451 = (i__5770__auto___13450 + (1));
-i__5770__auto___13450 = G__13451;
+var G__25302 = (i__5877__auto___25301 + (1));
+i__5877__auto___25301 = G__25302;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((0) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((0)),(0),null)):null);
-return re_frame.core.register_sub.cljs$core$IFn$_invoke$arity$variadic(argseq__5776__auto__);
+var argseq__5883__auto__ = ((((0) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((0)),(0),null)):null);
+return re_frame.core.register_sub.cljs$core$IFn$_invoke$arity$variadic(argseq__5883__auto__);
 });
 
 (re_frame.core.register_sub.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-re_frame.core.console.cljs$core$IFn$_invoke$arity$variadic(new cljs.core.Keyword(null,"warn","warn",-436710552),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["re-frame: \"register-sub\" is used to register the event ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.first(args))," but it is a deprecated part of the API. Please use \"reg-sub-raw\" instead."], 0));
+re_frame.core.console.cljs$core$IFn$_invoke$arity$variadic(new cljs.core.Keyword(null,"warn","warn",-436710552),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["re-frame: \"register-sub\" is used to register the event ",(""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.first(args)))," but it is a deprecated part of the API. Please use \"reg-sub-raw\" instead."], 0));
 
 return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(re_frame.core.reg_sub_raw,args);
 }));
@@ -1727,9 +1727,9 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(re_frame.core.reg_sub_raw,a
 (re_frame.core.register_sub.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(re_frame.core.register_sub.cljs$lang$applyTo = (function (seq13357){
-var self__5755__auto__ = this;
-return self__5755__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq13357));
+(re_frame.core.register_sub.cljs$lang$applyTo = (function (seq25190){
+var self__5862__auto__ = this;
+return self__5862__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq25190));
 }));
 
 

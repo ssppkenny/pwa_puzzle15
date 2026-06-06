@@ -6,8 +6,8 @@ goog.scope(function(){
  * simplified js->clj for JSON data, :key-fn default to keyword
  */
 shadow.json.to_clj = (function shadow$json$to_clj(var_args){
-var G__10145 = arguments.length;
-switch (G__10145) {
+var G__13418 = arguments.length;
+switch (G__13418) {
 case 1:
 return shadow.json.to_clj.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -17,7 +17,7 @@ return shadow.json.to_clj.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(argume
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -39,9 +39,9 @@ return x;
 if(cljs.core.boolean_QMARK_(x)){
 return x;
 } else {
-if(cljs.core.array_QMARK_(x)){
-return cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentVector.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$1((function (p1__10143_SHARP_){
-return shadow.json.to_clj.cljs$core$IFn$_invoke$arity$2(p1__10143_SHARP_,opts);
+if(cljs.core.truth_(cljs.core.array_QMARK_(x))){
+return cljs.core.into.cljs$core$IFn$_invoke$arity$3(cljs.core.PersistentVector.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$1((function (p1__13399_SHARP_){
+return shadow.json.to_clj.cljs$core$IFn$_invoke$arity$2(p1__13399_SHARP_,opts);
 })),cljs.core.array_seq.cljs$core$IFn$_invoke$arity$1(x));
 } else {
 var key_fn = cljs.core.get.cljs$core$IFn$_invoke$arity$3(opts,new cljs.core.Keyword(null,"key-fn","key-fn",-636154479),cljs.core.keyword);

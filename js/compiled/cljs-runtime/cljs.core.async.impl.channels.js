@@ -6,52 +6,52 @@ goog.provide('cljs.core.async.impl.channels');
  * @implements {cljs.core.IDeref}
  * @implements {cljs.core.IWithMeta}
 */
-cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369 = (function (val,meta15370){
+cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033 = (function (val,meta14034){
 this.val = val;
-this.meta15370 = meta15370;
+this.meta14034 = meta14034;
 this.cljs$lang$protocol_mask$partition0$ = 425984;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_15371,meta15370__$1){
+(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_14035,meta14034__$1){
 var self__ = this;
-var _15371__$1 = this;
-return (new cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369(self__.val,meta15370__$1));
+var _14035__$1 = this;
+return (new cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033(self__.val,meta14034__$1));
 }));
 
-(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_15371){
+(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_14035){
 var self__ = this;
-var _15371__$1 = this;
-return self__.meta15370;
+var _14035__$1 = this;
+return self__.meta14034;
 }));
 
-(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369.prototype.cljs$core$IDeref$_deref$arity$1 = (function (_){
+(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033.prototype.cljs$core$IDeref$_deref$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.val;
 }));
 
-(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"val","val",1769233139,null),new cljs.core.Symbol(null,"meta15370","meta15370",-1770272511,null)], null);
+(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"val","val",1769233139,null),new cljs.core.Symbol(null,"meta14034","meta14034",1181670376,null)], null);
 }));
 
-(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369.cljs$lang$type = true);
+(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033.cljs$lang$type = true);
 
-(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369.cljs$lang$ctorStr = "cljs.core.async.impl.channels/t_cljs$core$async$impl$channels15369");
+(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033.cljs$lang$ctorStr = "cljs.core.async.impl.channels/t_cljs$core$async$impl$channels14033");
 
-(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.core.async.impl.channels/t_cljs$core$async$impl$channels15369");
+(cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.core.async.impl.channels/t_cljs$core$async$impl$channels14033");
 }));
 
 /**
- * Positional factory function for cljs.core.async.impl.channels/t_cljs$core$async$impl$channels15369.
+ * Positional factory function for cljs.core.async.impl.channels/t_cljs$core$async$impl$channels14033.
  */
-cljs.core.async.impl.channels.__GT_t_cljs$core$async$impl$channels15369 = (function cljs$core$async$impl$channels$__GT_t_cljs$core$async$impl$channels15369(val,meta15370){
-return (new cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369(val,meta15370));
+cljs.core.async.impl.channels.__GT_t_cljs$core$async$impl$channels14033 = (function cljs$core$async$impl$channels$__GT_t_cljs$core$async$impl$channels14033(val,meta14034){
+return (new cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033(val,meta14034));
 });
 
 
 cljs.core.async.impl.channels.box = (function cljs$core$async$impl$channels$box(val){
-return (new cljs.core.async.impl.channels.t_cljs$core$async$impl$channels15369(val,cljs.core.PersistentArrayMap.EMPTY));
+return (new cljs.core.async.impl.channels.t_cljs$core$async$impl$channels14033(val,cljs.core.PersistentArrayMap.EMPTY));
 });
 
 /**
@@ -70,8 +70,8 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 
 (cljs.core.async.impl.channels.PutBox.cljs$lang$ctorStr = "cljs.core.async.impl.channels/PutBox");
 
-(cljs.core.async.impl.channels.PutBox.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.core.async.impl.channels/PutBox");
+(cljs.core.async.impl.channels.PutBox.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.core.async.impl.channels/PutBox");
 }));
 
 /**
@@ -91,15 +91,15 @@ cljs.core.async.impl.channels.MAX_DIRTY = (64);
  */
 cljs.core.async.impl.channels.MMC = function(){};
 
-var cljs$core$async$impl$channels$MMC$abort$dyn_15464 = (function (this$){
-var x__5393__auto__ = (((this$ == null))?null:this$);
-var m__5394__auto__ = (cljs.core.async.impl.channels.abort[goog.typeOf(x__5393__auto__)]);
-if((!((m__5394__auto__ == null)))){
-return (m__5394__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5394__auto__.cljs$core$IFn$_invoke$arity$1(this$) : m__5394__auto__.call(null,this$));
+var cljs$core$async$impl$channels$MMC$abort$dyn_14392 = (function (this$){
+var x__5498__auto__ = (((this$ == null))?null:this$);
+var m__5499__auto__ = (cljs.core.async.impl.channels.abort[goog.typeOf(x__5498__auto__)]);
+if((!((m__5499__auto__ == null)))){
+return (m__5499__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5499__auto__.cljs$core$IFn$_invoke$arity$1(this$) : m__5499__auto__.call(null,this$));
 } else {
-var m__5392__auto__ = (cljs.core.async.impl.channels.abort["_"]);
-if((!((m__5392__auto__ == null)))){
-return (m__5392__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5392__auto__.cljs$core$IFn$_invoke$arity$1(this$) : m__5392__auto__.call(null,this$));
+var m__5497__auto__ = (cljs.core.async.impl.channels.abort["_"]);
+if((!((m__5497__auto__ == null)))){
+return (m__5497__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5497__auto__.cljs$core$IFn$_invoke$arity$1(this$) : m__5497__auto__.call(null,this$));
 } else {
 throw cljs.core.missing_protocol("MMC.abort",this$);
 }
@@ -109,7 +109,7 @@ cljs.core.async.impl.channels.abort = (function cljs$core$async$impl$channels$ab
 if((((!((this$ == null)))) && ((!((this$.cljs$core$async$impl$channels$MMC$abort$arity$1 == null)))))){
 return this$.cljs$core$async$impl$channels$MMC$abort$arity$1(this$);
 } else {
-return cljs$core$async$impl$channels$MMC$abort$dyn_15464(this$);
+return cljs$core$async$impl$channels$MMC$abort$dyn_14392(this$);
 }
 });
 
@@ -136,17 +136,17 @@ this.add_BANG_ = add_BANG_;
 var self__ = this;
 var this$__$1 = this;
 while(true){
-var putter_15465 = self__.puts.pop();
-if((putter_15465 == null)){
+var putter_14403 = self__.puts.pop();
+if((putter_14403 == null)){
 } else {
-var put_handler_15466 = putter_15465.handler;
-var val_15467 = putter_15465.val;
-if(put_handler_15466.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null)){
-var put_cb_15468 = put_handler_15466.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
-cljs.core.async.impl.dispatch.run(((function (put_cb_15468,put_handler_15466,val_15467,putter_15465,this$__$1){
+var put_handler_14404 = putter_14403.handler;
+var val_14405 = putter_14403.val;
+if(put_handler_14404.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null)){
+var put_cb_14406 = put_handler_14404.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
+cljs.core.async.impl.dispatch.run(((function (put_cb_14406,put_handler_14404,val_14405,putter_14403,this$__$1){
 return (function (){
-return (put_cb_15468.cljs$core$IFn$_invoke$arity$1 ? put_cb_15468.cljs$core$IFn$_invoke$arity$1(true) : put_cb_15468.call(null,true));
-});})(put_cb_15468,put_handler_15466,val_15467,putter_15465,this$__$1))
+return (put_cb_14406.cljs$core$IFn$_invoke$arity$1 ? put_cb_14406.cljs$core$IFn$_invoke$arity$1(true) : put_cb_14406.call(null,true));
+});})(put_cb_14406,put_handler_14404,val_14405,putter_14403,this$__$1))
 );
 } else {
 continue;
@@ -167,7 +167,7 @@ var self__ = this;
 var this$__$1 = this;
 if((!((val == null)))){
 } else {
-throw (new Error(["Assert failed: ","Can't put nil on a channel","\n","(not (nil? val))"].join('')));
+throw (new Error((""+"Assert failed: "+"Can't put nil on a channel"+"\n"+"(not (nil? val))")));
 }
 
 var closed__$1 = self__.closed;
@@ -179,11 +179,11 @@ handler.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
 
 return cljs.core.async.impl.channels.box(false);
 } else {
-if(cljs.core.truth_((function (){var and__5043__auto__ = self__.buf;
-if(cljs.core.truth_(and__5043__auto__)){
+if(cljs.core.truth_((function (){var and__5140__auto__ = self__.buf;
+if(cljs.core.truth_(and__5140__auto__)){
 return cljs.core.not(self__.buf.cljs$core$async$impl$protocols$Buffer$full_QMARK_$arity$1(null));
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 })())){
 handler.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
@@ -196,16 +196,16 @@ var taker = self__.takes.pop();
 if(taker.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null)){
 var ret = taker.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
 var val__$1 = self__.buf.cljs$core$async$impl$protocols$Buffer$remove_BANG_$arity$1(null);
-var G__15471 = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(takers,((function (takers,ret,val__$1,taker,done_QMARK_,closed__$1,this$__$1){
+var G__14415 = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(takers,((function (takers,ret,val__$1,taker,done_QMARK_,closed__$1,this$__$1){
 return (function (){
 return (ret.cljs$core$IFn$_invoke$arity$1 ? ret.cljs$core$IFn$_invoke$arity$1(val__$1) : ret.call(null,val__$1));
 });})(takers,ret,val__$1,taker,done_QMARK_,closed__$1,this$__$1))
 );
-takers = G__15471;
+takers = G__14415;
 continue;
 } else {
-var G__15472 = takers;
-takers = G__15472;
+var G__14416 = takers;
+takers = G__14416;
 continue;
 }
 } else {
@@ -220,53 +220,53 @@ this$__$1.cljs$core$async$impl$channels$MMC$abort$arity$1(null);
 }
 
 if(cljs.core.seq(take_cbs)){
-var seq__15391_15473 = cljs.core.seq(take_cbs);
-var chunk__15392_15474 = null;
-var count__15393_15475 = (0);
-var i__15394_15476 = (0);
+var seq__14098_14419 = cljs.core.seq(take_cbs);
+var chunk__14099_14420 = null;
+var count__14100_14421 = (0);
+var i__14101_14422 = (0);
 while(true){
-if((i__15394_15476 < count__15393_15475)){
-var f_15477 = chunk__15392_15474.cljs$core$IIndexed$_nth$arity$2(null,i__15394_15476);
-cljs.core.async.impl.dispatch.run(f_15477);
+if((i__14101_14422 < count__14100_14421)){
+var f_14423 = chunk__14099_14420.cljs$core$IIndexed$_nth$arity$2(null,i__14101_14422);
+cljs.core.async.impl.dispatch.run(f_14423);
 
 
-var G__15478 = seq__15391_15473;
-var G__15479 = chunk__15392_15474;
-var G__15480 = count__15393_15475;
-var G__15481 = (i__15394_15476 + (1));
-seq__15391_15473 = G__15478;
-chunk__15392_15474 = G__15479;
-count__15393_15475 = G__15480;
-i__15394_15476 = G__15481;
+var G__14425 = seq__14098_14419;
+var G__14426 = chunk__14099_14420;
+var G__14427 = count__14100_14421;
+var G__14428 = (i__14101_14422 + (1));
+seq__14098_14419 = G__14425;
+chunk__14099_14420 = G__14426;
+count__14100_14421 = G__14427;
+i__14101_14422 = G__14428;
 continue;
 } else {
-var temp__5804__auto___15482 = cljs.core.seq(seq__15391_15473);
-if(temp__5804__auto___15482){
-var seq__15391_15483__$1 = temp__5804__auto___15482;
-if(cljs.core.chunked_seq_QMARK_(seq__15391_15483__$1)){
-var c__5568__auto___15484 = cljs.core.chunk_first(seq__15391_15483__$1);
-var G__15485 = cljs.core.chunk_rest(seq__15391_15483__$1);
-var G__15486 = c__5568__auto___15484;
-var G__15487 = cljs.core.count(c__5568__auto___15484);
-var G__15488 = (0);
-seq__15391_15473 = G__15485;
-chunk__15392_15474 = G__15486;
-count__15393_15475 = G__15487;
-i__15394_15476 = G__15488;
+var temp__5825__auto___14432 = cljs.core.seq(seq__14098_14419);
+if(temp__5825__auto___14432){
+var seq__14098_14433__$1 = temp__5825__auto___14432;
+if(cljs.core.chunked_seq_QMARK_(seq__14098_14433__$1)){
+var c__5673__auto___14434 = cljs.core.chunk_first(seq__14098_14433__$1);
+var G__14437 = cljs.core.chunk_rest(seq__14098_14433__$1);
+var G__14438 = c__5673__auto___14434;
+var G__14439 = cljs.core.count(c__5673__auto___14434);
+var G__14440 = (0);
+seq__14098_14419 = G__14437;
+chunk__14099_14420 = G__14438;
+count__14100_14421 = G__14439;
+i__14101_14422 = G__14440;
 continue;
 } else {
-var f_15489 = cljs.core.first(seq__15391_15483__$1);
-cljs.core.async.impl.dispatch.run(f_15489);
+var f_14441 = cljs.core.first(seq__14098_14433__$1);
+cljs.core.async.impl.dispatch.run(f_14441);
 
 
-var G__15490 = cljs.core.next(seq__15391_15483__$1);
-var G__15491 = null;
-var G__15492 = (0);
-var G__15493 = (0);
-seq__15391_15473 = G__15490;
-chunk__15392_15474 = G__15491;
-count__15393_15475 = G__15492;
-i__15394_15476 = G__15493;
+var G__14443 = cljs.core.next(seq__14098_14433__$1);
+var G__14444 = null;
+var G__14445 = (0);
+var G__14446 = (0);
+seq__14098_14419 = G__14443;
+chunk__14099_14420 = G__14444;
+count__14100_14421 = G__14445;
+i__14101_14422 = G__14446;
 continue;
 }
 } else {
@@ -314,7 +314,7 @@ self__.puts.cleanup(cljs.core.async.impl.channels.put_active_QMARK_);
 if(cljs.core.truth_(handler.cljs$core$async$impl$protocols$Handler$blockable_QMARK_$arity$1(null))){
 if((self__.puts.length < (1024))){
 } else {
-throw (new Error(["Assert failed: ",["No more than ",cljs.core.str.cljs$core$IFn$_invoke$arity$1((1024))," pending puts are allowed on a single channel."," Consider using a windowed buffer."].join(''),"\n","(< (.-length puts) impl/MAX-QUEUE-SIZE)"].join('')));
+throw (new Error((""+"Assert failed: "+cljs.core.str.cljs$core$IFn$_invoke$arity$1((""+"No more than "+cljs.core.str.cljs$core$IFn$_invoke$arity$1((1024))+" pending puts are allowed on a single channel."+" Consider using a windowed buffer."))+"\n"+"(< (.-length puts) impl/MAX-QUEUE-SIZE)")));
 }
 
 self__.puts.unbounded_unshift((new cljs.core.async.impl.channels.PutBox(handler,val)));
@@ -337,27 +337,27 @@ if((!(handler.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null)
 return null;
 } else {
 if((((!((self__.buf == null)))) && ((cljs.core.count(self__.buf) > (0))))){
-var temp__5802__auto__ = handler.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
-if(cljs.core.truth_(temp__5802__auto__)){
-var take_cb = temp__5802__auto__;
+var temp__5823__auto__ = handler.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
+if(cljs.core.truth_(temp__5823__auto__)){
+var take_cb = temp__5823__auto__;
 var val = self__.buf.cljs$core$async$impl$protocols$Buffer$remove_BANG_$arity$1(null);
-var vec__15401 = ((((cljs.core.not(self__.buf.cljs$core$async$impl$protocols$Buffer$full_QMARK_$arity$1(null))) && ((self__.puts.length > (0)))))?(function (){var cbs = cljs.core.PersistentVector.EMPTY;
+var vec__14154 = ((((cljs.core.not(self__.buf.cljs$core$async$impl$protocols$Buffer$full_QMARK_$arity$1(null))) && ((self__.puts.length > (0)))))?(function (){var cbs = cljs.core.PersistentVector.EMPTY;
 while(true){
 var putter = self__.puts.pop();
 var put_handler = putter.handler;
 var val__$1 = putter.val;
-var cb = (function (){var and__5043__auto__ = put_handler.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null);
-if(and__5043__auto__){
+var cb = (function (){var and__5140__auto__ = put_handler.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null);
+if(and__5140__auto__){
 return put_handler.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 })();
 var cbs__$1 = (cljs.core.truth_(cb)?cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cbs,cb):cbs);
 var done_QMARK_ = (cljs.core.truth_(cb)?cljs.core.reduced_QMARK_((self__.add_BANG_.cljs$core$IFn$_invoke$arity$2 ? self__.add_BANG_.cljs$core$IFn$_invoke$arity$2(self__.buf,val__$1) : self__.add_BANG_.call(null,self__.buf,val__$1))):null);
 if(((cljs.core.not(done_QMARK_)) && (((cljs.core.not(self__.buf.cljs$core$async$impl$protocols$Buffer$full_QMARK_$arity$1(null))) && ((self__.puts.length > (0))))))){
-var G__15495 = cbs__$1;
-cbs = G__15495;
+var G__14512 = cbs__$1;
+cbs = G__14512;
 continue;
 } else {
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [done_QMARK_,cbs__$1], null);
@@ -365,68 +365,68 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 break;
 }
 })():null);
-var done_QMARK_ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__15401,(0),null);
-var cbs = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__15401,(1),null);
+var done_QMARK_ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__14154,(0),null);
+var cbs = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__14154,(1),null);
 if(cljs.core.truth_(done_QMARK_)){
 this$__$1.cljs$core$async$impl$channels$MMC$abort$arity$1(null);
 } else {
 }
 
-var seq__15409_15497 = cljs.core.seq(cbs);
-var chunk__15410_15498 = null;
-var count__15411_15499 = (0);
-var i__15412_15500 = (0);
+var seq__14198_14521 = cljs.core.seq(cbs);
+var chunk__14200_14522 = null;
+var count__14201_14523 = (0);
+var i__14202_14524 = (0);
 while(true){
-if((i__15412_15500 < count__15411_15499)){
-var cb_15501 = chunk__15410_15498.cljs$core$IIndexed$_nth$arity$2(null,i__15412_15500);
-cljs.core.async.impl.dispatch.run(((function (seq__15409_15497,chunk__15410_15498,count__15411_15499,i__15412_15500,cb_15501,val,vec__15401,done_QMARK_,cbs,take_cb,temp__5802__auto__,this$__$1){
+if((i__14202_14524 < count__14201_14523)){
+var cb_14531 = chunk__14200_14522.cljs$core$IIndexed$_nth$arity$2(null,i__14202_14524);
+cljs.core.async.impl.dispatch.run(((function (seq__14198_14521,chunk__14200_14522,count__14201_14523,i__14202_14524,cb_14531,val,vec__14154,done_QMARK_,cbs,take_cb,temp__5823__auto__,this$__$1){
 return (function (){
-return (cb_15501.cljs$core$IFn$_invoke$arity$1 ? cb_15501.cljs$core$IFn$_invoke$arity$1(true) : cb_15501.call(null,true));
-});})(seq__15409_15497,chunk__15410_15498,count__15411_15499,i__15412_15500,cb_15501,val,vec__15401,done_QMARK_,cbs,take_cb,temp__5802__auto__,this$__$1))
+return (cb_14531.cljs$core$IFn$_invoke$arity$1 ? cb_14531.cljs$core$IFn$_invoke$arity$1(true) : cb_14531.call(null,true));
+});})(seq__14198_14521,chunk__14200_14522,count__14201_14523,i__14202_14524,cb_14531,val,vec__14154,done_QMARK_,cbs,take_cb,temp__5823__auto__,this$__$1))
 );
 
 
-var G__15502 = seq__15409_15497;
-var G__15503 = chunk__15410_15498;
-var G__15504 = count__15411_15499;
-var G__15505 = (i__15412_15500 + (1));
-seq__15409_15497 = G__15502;
-chunk__15410_15498 = G__15503;
-count__15411_15499 = G__15504;
-i__15412_15500 = G__15505;
+var G__14536 = seq__14198_14521;
+var G__14537 = chunk__14200_14522;
+var G__14538 = count__14201_14523;
+var G__14539 = (i__14202_14524 + (1));
+seq__14198_14521 = G__14536;
+chunk__14200_14522 = G__14537;
+count__14201_14523 = G__14538;
+i__14202_14524 = G__14539;
 continue;
 } else {
-var temp__5804__auto___15506 = cljs.core.seq(seq__15409_15497);
-if(temp__5804__auto___15506){
-var seq__15409_15507__$1 = temp__5804__auto___15506;
-if(cljs.core.chunked_seq_QMARK_(seq__15409_15507__$1)){
-var c__5568__auto___15508 = cljs.core.chunk_first(seq__15409_15507__$1);
-var G__15509 = cljs.core.chunk_rest(seq__15409_15507__$1);
-var G__15510 = c__5568__auto___15508;
-var G__15511 = cljs.core.count(c__5568__auto___15508);
-var G__15512 = (0);
-seq__15409_15497 = G__15509;
-chunk__15410_15498 = G__15510;
-count__15411_15499 = G__15511;
-i__15412_15500 = G__15512;
+var temp__5825__auto___14540 = cljs.core.seq(seq__14198_14521);
+if(temp__5825__auto___14540){
+var seq__14198_14541__$1 = temp__5825__auto___14540;
+if(cljs.core.chunked_seq_QMARK_(seq__14198_14541__$1)){
+var c__5673__auto___14543 = cljs.core.chunk_first(seq__14198_14541__$1);
+var G__14545 = cljs.core.chunk_rest(seq__14198_14541__$1);
+var G__14546 = c__5673__auto___14543;
+var G__14547 = cljs.core.count(c__5673__auto___14543);
+var G__14548 = (0);
+seq__14198_14521 = G__14545;
+chunk__14200_14522 = G__14546;
+count__14201_14523 = G__14547;
+i__14202_14524 = G__14548;
 continue;
 } else {
-var cb_15516 = cljs.core.first(seq__15409_15507__$1);
-cljs.core.async.impl.dispatch.run(((function (seq__15409_15497,chunk__15410_15498,count__15411_15499,i__15412_15500,cb_15516,seq__15409_15507__$1,temp__5804__auto___15506,val,vec__15401,done_QMARK_,cbs,take_cb,temp__5802__auto__,this$__$1){
+var cb_14552 = cljs.core.first(seq__14198_14541__$1);
+cljs.core.async.impl.dispatch.run(((function (seq__14198_14521,chunk__14200_14522,count__14201_14523,i__14202_14524,cb_14552,seq__14198_14541__$1,temp__5825__auto___14540,val,vec__14154,done_QMARK_,cbs,take_cb,temp__5823__auto__,this$__$1){
 return (function (){
-return (cb_15516.cljs$core$IFn$_invoke$arity$1 ? cb_15516.cljs$core$IFn$_invoke$arity$1(true) : cb_15516.call(null,true));
-});})(seq__15409_15497,chunk__15410_15498,count__15411_15499,i__15412_15500,cb_15516,seq__15409_15507__$1,temp__5804__auto___15506,val,vec__15401,done_QMARK_,cbs,take_cb,temp__5802__auto__,this$__$1))
+return (cb_14552.cljs$core$IFn$_invoke$arity$1 ? cb_14552.cljs$core$IFn$_invoke$arity$1(true) : cb_14552.call(null,true));
+});})(seq__14198_14521,chunk__14200_14522,count__14201_14523,i__14202_14524,cb_14552,seq__14198_14541__$1,temp__5825__auto___14540,val,vec__14154,done_QMARK_,cbs,take_cb,temp__5823__auto__,this$__$1))
 );
 
 
-var G__15518 = cljs.core.next(seq__15409_15507__$1);
-var G__15519 = null;
-var G__15520 = (0);
-var G__15521 = (0);
-seq__15409_15497 = G__15518;
-chunk__15410_15498 = G__15519;
-count__15411_15499 = G__15520;
-i__15412_15500 = G__15521;
+var G__14557 = cljs.core.next(seq__14198_14541__$1);
+var G__14558 = null;
+var G__14559 = (0);
+var G__14560 = (0);
+seq__14198_14521 = G__14557;
+chunk__14200_14522 = G__14558;
+count__14201_14523 = G__14559;
+i__14202_14524 = G__14560;
 continue;
 }
 } else {
@@ -470,18 +470,18 @@ if(cljs.core.truth_(self__.buf)){
 } else {
 }
 
-if(cljs.core.truth_((function (){var and__5043__auto__ = handler.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null);
-if(cljs.core.truth_(and__5043__auto__)){
+if(cljs.core.truth_((function (){var and__5140__auto__ = handler.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null);
+if(cljs.core.truth_(and__5140__auto__)){
 return handler.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 })())){
-var has_val = (function (){var and__5043__auto__ = self__.buf;
-if(cljs.core.truth_(and__5043__auto__)){
+var has_val = (function (){var and__5140__auto__ = self__.buf;
+if(cljs.core.truth_(and__5140__auto__)){
 return (cljs.core.count(self__.buf) > (0));
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 })();
 var val = (cljs.core.truth_(has_val)?self__.buf.cljs$core$async$impl$protocols$Buffer$remove_BANG_$arity$1(null):null);
@@ -501,7 +501,7 @@ self__.takes.cleanup(cljs.core.async.impl.protocols.active_QMARK_);
 if(cljs.core.truth_(handler.cljs$core$async$impl$protocols$Handler$blockable_QMARK_$arity$1(null))){
 if((self__.takes.length < (1024))){
 } else {
-throw (new Error(["Assert failed: ",["No more than ",cljs.core.str.cljs$core$IFn$_invoke$arity$1((1024))," pending takes are allowed on a single channel."].join(''),"\n","(< (.-length takes) impl/MAX-QUEUE-SIZE)"].join('')));
+throw (new Error((""+"Assert failed: "+cljs.core.str.cljs$core$IFn$_invoke$arity$1((""+"No more than "+cljs.core.str.cljs$core$IFn$_invoke$arity$1((1024))+" pending takes are allowed on a single channel."))+"\n"+"(< (.-length takes) impl/MAX-QUEUE-SIZE)")));
 }
 
 self__.takes.unbounded_unshift(handler);
@@ -531,11 +531,11 @@ return null;
 } else {
 (self__.closed = true);
 
-if(cljs.core.truth_((function (){var and__5043__auto__ = self__.buf;
-if(cljs.core.truth_(and__5043__auto__)){
+if(cljs.core.truth_((function (){var and__5140__auto__ = self__.buf;
+if(cljs.core.truth_(and__5140__auto__)){
 return (self__.puts.length === (0));
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 })())){
 (self__.add_BANG_.cljs$core$IFn$_invoke$arity$1 ? self__.add_BANG_.cljs$core$IFn$_invoke$arity$1(self__.buf) : self__.add_BANG_.call(null,self__.buf));
@@ -543,22 +543,22 @@ return and__5043__auto__;
 }
 
 while(true){
-var taker_15523 = self__.takes.pop();
-if((taker_15523 == null)){
+var taker_14585 = self__.takes.pop();
+if((taker_14585 == null)){
 } else {
-if(taker_15523.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null)){
-var take_cb_15524 = taker_15523.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
-var val_15525 = (cljs.core.truth_((function (){var and__5043__auto__ = self__.buf;
-if(cljs.core.truth_(and__5043__auto__)){
+if(taker_14585.cljs$core$async$impl$protocols$Handler$active_QMARK_$arity$1(null)){
+var take_cb_14587 = taker_14585.cljs$core$async$impl$protocols$Handler$commit$arity$1(null);
+var val_14588 = (cljs.core.truth_((function (){var and__5140__auto__ = self__.buf;
+if(cljs.core.truth_(and__5140__auto__)){
 return (cljs.core.count(self__.buf) > (0));
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 })())?self__.buf.cljs$core$async$impl$protocols$Buffer$remove_BANG_$arity$1(null):null);
-cljs.core.async.impl.dispatch.run(((function (take_cb_15524,val_15525,taker_15523,this$__$1){
+cljs.core.async.impl.dispatch.run(((function (take_cb_14587,val_14588,taker_14585,this$__$1){
 return (function (){
-return (take_cb_15524.cljs$core$IFn$_invoke$arity$1 ? take_cb_15524.cljs$core$IFn$_invoke$arity$1(val_15525) : take_cb_15524.call(null,val_15525));
-});})(take_cb_15524,val_15525,taker_15523,this$__$1))
+return (take_cb_14587.cljs$core$IFn$_invoke$arity$1 ? take_cb_14587.cljs$core$IFn$_invoke$arity$1(val_14588) : take_cb_14587.call(null,val_14588));
+});})(take_cb_14587,val_14588,taker_14585,this$__$1))
 );
 } else {
 }
@@ -585,8 +585,8 @@ return new cljs.core.PersistentVector(null, 7, 5, cljs.core.PersistentVector.EMP
 
 (cljs.core.async.impl.channels.ManyToManyChannel.cljs$lang$ctorStr = "cljs.core.async.impl.channels/ManyToManyChannel");
 
-(cljs.core.async.impl.channels.ManyToManyChannel.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.core.async.impl.channels/ManyToManyChannel");
+(cljs.core.async.impl.channels.ManyToManyChannel.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.core.async.impl.channels/ManyToManyChannel");
 }));
 
 /**
@@ -602,14 +602,14 @@ console.log(ex);
 return null;
 });
 cljs.core.async.impl.channels.handle = (function cljs$core$async$impl$channels$handle(buf,exh,t){
-var else$ = (function (){var fexpr__15441 = (function (){var or__5045__auto__ = exh;
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var else$ = (function (){var fexpr__14322 = (function (){var or__5142__auto__ = exh;
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return cljs.core.async.impl.channels.ex_handler;
 }
 })();
-return (fexpr__15441.cljs$core$IFn$_invoke$arity$1 ? fexpr__15441.cljs$core$IFn$_invoke$arity$1(t) : fexpr__15441.call(null,t));
+return (fexpr__14322.cljs$core$IFn$_invoke$arity$1 ? fexpr__14322.cljs$core$IFn$_invoke$arity$1(t) : fexpr__14322.call(null,t));
 })();
 if((else$ == null)){
 return buf;
@@ -618,8 +618,8 @@ return cljs.core.async.impl.protocols.add_BANG_.cljs$core$IFn$_invoke$arity$2(bu
 }
 });
 cljs.core.async.impl.channels.chan = (function cljs$core$async$impl$channels$chan(var_args){
-var G__15448 = arguments.length;
-switch (G__15448) {
+var G__14332 = arguments.length;
+switch (G__14332) {
 case 1:
 return cljs.core.async.impl.channels.chan.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -633,7 +633,7 @@ return cljs.core.async.impl.channels.chan.cljs$core$IFn$_invoke$arity$3((argumen
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -649,29 +649,29 @@ return cljs.core.async.impl.channels.chan.cljs$core$IFn$_invoke$arity$3(buf,xfor
 (cljs.core.async.impl.channels.chan.cljs$core$IFn$_invoke$arity$3 = (function (buf,xform,exh){
 return (new cljs.core.async.impl.channels.ManyToManyChannel(cljs.core.async.impl.buffers.ring_buffer((32)),(0),cljs.core.async.impl.buffers.ring_buffer((32)),(0),buf,false,(function (){var add_BANG_ = (cljs.core.truth_(xform)?(xform.cljs$core$IFn$_invoke$arity$1 ? xform.cljs$core$IFn$_invoke$arity$1(cljs.core.async.impl.protocols.add_BANG_) : xform.call(null,cljs.core.async.impl.protocols.add_BANG_)):cljs.core.async.impl.protocols.add_BANG_);
 return (function() {
-var G__15530 = null;
-var G__15530__1 = (function (buf__$1){
+var G__14614 = null;
+var G__14614__1 = (function (buf__$1){
 try{return (add_BANG_.cljs$core$IFn$_invoke$arity$1 ? add_BANG_.cljs$core$IFn$_invoke$arity$1(buf__$1) : add_BANG_.call(null,buf__$1));
-}catch (e15457){var t = e15457;
+}catch (e14359){var t = e14359;
 return cljs.core.async.impl.channels.handle(buf__$1,exh,t);
 }});
-var G__15530__2 = (function (buf__$1,val){
+var G__14614__2 = (function (buf__$1,val){
 try{return (add_BANG_.cljs$core$IFn$_invoke$arity$2 ? add_BANG_.cljs$core$IFn$_invoke$arity$2(buf__$1,val) : add_BANG_.call(null,buf__$1,val));
-}catch (e15458){var t = e15458;
+}catch (e14362){var t = e14362;
 return cljs.core.async.impl.channels.handle(buf__$1,exh,t);
 }});
-G__15530 = function(buf__$1,val){
+G__14614 = function(buf__$1,val){
 switch(arguments.length){
 case 1:
-return G__15530__1.call(this,buf__$1);
+return G__14614__1.call(this,buf__$1);
 case 2:
-return G__15530__2.call(this,buf__$1,val);
+return G__14614__2.call(this,buf__$1,val);
 }
 throw(new Error('Invalid arity: ' + arguments.length));
 };
-G__15530.cljs$core$IFn$_invoke$arity$1 = G__15530__1;
-G__15530.cljs$core$IFn$_invoke$arity$2 = G__15530__2;
-return G__15530;
+G__14614.cljs$core$IFn$_invoke$arity$1 = G__14614__1;
+G__14614.cljs$core$IFn$_invoke$arity$2 = G__14614__2;
+return G__14614;
 })()
 })()));
 }));

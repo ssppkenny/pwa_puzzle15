@@ -2,16 +2,16 @@ goog.provide('clojure.set');
 clojure.set.bubble_max_key = (function clojure$set$bubble_max_key(k,coll){
 
 var max = cljs.core.apply.cljs$core$IFn$_invoke$arity$3(cljs.core.max_key,k,coll);
-return cljs.core.cons(max,cljs.core.remove.cljs$core$IFn$_invoke$arity$2((function (p1__7531_SHARP_){
-return (max === p1__7531_SHARP_);
+return cljs.core.cons(max,cljs.core.remove.cljs$core$IFn$_invoke$arity$2((function (p1__12020_SHARP_){
+return (max === p1__12020_SHARP_);
 }),coll));
 });
 /**
  * Return a set that is the union of the input sets
  */
 clojure.set.union = (function clojure$set$union(var_args){
-var G__7550 = arguments.length;
-switch (G__7550) {
+var G__12025 = arguments.length;
+switch (G__12025) {
 case 0:
 return clojure.set.union.cljs$core$IFn$_invoke$arity$0();
 
@@ -25,23 +25,23 @@ return clojure.set.union.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(argumen
 
 break;
 default:
-var args_arr__5794__auto__ = [];
-var len__5769__auto___7707 = arguments.length;
-var i__5770__auto___7708 = (0);
+var args_arr__5901__auto__ = [];
+var len__5876__auto___12150 = arguments.length;
+var i__5877__auto___12151 = (0);
 while(true){
-if((i__5770__auto___7708 < len__5769__auto___7707)){
-args_arr__5794__auto__.push((arguments[i__5770__auto___7708]));
+if((i__5877__auto___12151 < len__5876__auto___12150)){
+args_arr__5901__auto__.push((arguments[i__5877__auto___12151]));
 
-var G__7710 = (i__5770__auto___7708 + (1));
-i__5770__auto___7708 = G__7710;
+var G__12161 = (i__5877__auto___12151 + (1));
+i__5877__auto___12151 = G__12161;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5795__auto__ = (new cljs.core.IndexedSeq(args_arr__5794__auto__.slice((2)),(0),null));
-return clojure.set.union.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5795__auto__);
+var argseq__5902__auto__ = ((((2) < args_arr__5901__auto__.length))?(new cljs.core.IndexedSeq(args_arr__5901__auto__.slice((2)),(0),null)):null);
+return clojure.set.union.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5902__auto__);
 
 }
 });
@@ -68,13 +68,13 @@ return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(cljs.core.into,cljs.core.f
 }));
 
 /** @this {Function} */
-(clojure.set.union.cljs$lang$applyTo = (function (seq7543){
-var G__7544 = cljs.core.first(seq7543);
-var seq7543__$1 = cljs.core.next(seq7543);
-var G__7545 = cljs.core.first(seq7543__$1);
-var seq7543__$2 = cljs.core.next(seq7543__$1);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__7544,G__7545,seq7543__$2);
+(clojure.set.union.cljs$lang$applyTo = (function (seq12022){
+var G__12023 = cljs.core.first(seq12022);
+var seq12022__$1 = cljs.core.next(seq12022);
+var G__12024 = cljs.core.first(seq12022__$1);
+var seq12022__$2 = cljs.core.next(seq12022__$1);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__12023,G__12024,seq12022__$2);
 }));
 
 (clojure.set.union.cljs$lang$maxFixedArity = (2));
@@ -83,8 +83,8 @@ return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__7544,G__7545,s
  * Return a set that is the intersection of the input sets
  */
 clojure.set.intersection = (function clojure$set$intersection(var_args){
-var G__7587 = arguments.length;
-switch (G__7587) {
+var G__12036 = arguments.length;
+switch (G__12036) {
 case 1:
 return clojure.set.intersection.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -94,23 +94,23 @@ return clojure.set.intersection.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(
 
 break;
 default:
-var args_arr__5794__auto__ = [];
-var len__5769__auto___7734 = arguments.length;
-var i__5770__auto___7738 = (0);
+var args_arr__5901__auto__ = [];
+var len__5876__auto___12169 = arguments.length;
+var i__5877__auto___12170 = (0);
 while(true){
-if((i__5770__auto___7738 < len__5769__auto___7734)){
-args_arr__5794__auto__.push((arguments[i__5770__auto___7738]));
+if((i__5877__auto___12170 < len__5876__auto___12169)){
+args_arr__5901__auto__.push((arguments[i__5877__auto___12170]));
 
-var G__7740 = (i__5770__auto___7738 + (1));
-i__5770__auto___7738 = G__7740;
+var G__12171 = (i__5877__auto___12170 + (1));
+i__5877__auto___12170 = G__12171;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5795__auto__ = (new cljs.core.IndexedSeq(args_arr__5794__auto__.slice((2)),(0),null));
-return clojure.set.intersection.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5795__auto__);
+var argseq__5902__auto__ = ((((2) < args_arr__5901__auto__.length))?(new cljs.core.IndexedSeq(args_arr__5901__auto__.slice((2)),(0),null)):null);
+return clojure.set.intersection.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5902__auto__);
 
 }
 });
@@ -122,10 +122,10 @@ return s1;
 (clojure.set.intersection.cljs$core$IFn$_invoke$arity$2 = (function (s1,s2){
 while(true){
 if((cljs.core.count(s2) < cljs.core.count(s1))){
-var G__7746 = s2;
-var G__7747 = s1;
-s1 = G__7746;
-s2 = G__7747;
+var G__12175 = s2;
+var G__12176 = s1;
+s1 = G__12175;
+s2 = G__12176;
 continue;
 } else {
 return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(((function (s1,s2){
@@ -143,20 +143,20 @@ break;
 }));
 
 (clojure.set.intersection.cljs$core$IFn$_invoke$arity$variadic = (function (s1,s2,sets){
-var bubbled_sets = clojure.set.bubble_max_key((function (p1__7571_SHARP_){
-return (- cljs.core.count(p1__7571_SHARP_));
+var bubbled_sets = clojure.set.bubble_max_key((function (p1__12031_SHARP_){
+return (- cljs.core.count(p1__12031_SHARP_));
 }),cljs.core.conj.cljs$core$IFn$_invoke$arity$variadic(sets,s2,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([s1], 0)));
 return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(clojure.set.intersection,cljs.core.first(bubbled_sets),cljs.core.rest(bubbled_sets));
 }));
 
 /** @this {Function} */
-(clojure.set.intersection.cljs$lang$applyTo = (function (seq7580){
-var G__7581 = cljs.core.first(seq7580);
-var seq7580__$1 = cljs.core.next(seq7580);
-var G__7583 = cljs.core.first(seq7580__$1);
-var seq7580__$2 = cljs.core.next(seq7580__$1);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__7581,G__7583,seq7580__$2);
+(clojure.set.intersection.cljs$lang$applyTo = (function (seq12033){
+var G__12034 = cljs.core.first(seq12033);
+var seq12033__$1 = cljs.core.next(seq12033);
+var G__12035 = cljs.core.first(seq12033__$1);
+var seq12033__$2 = cljs.core.next(seq12033__$1);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__12034,G__12035,seq12033__$2);
 }));
 
 (clojure.set.intersection.cljs$lang$maxFixedArity = (2));
@@ -165,8 +165,8 @@ return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__7581,G__7583,s
  * Return a set that is the first set without elements of the remaining sets
  */
 clojure.set.difference = (function clojure$set$difference(var_args){
-var G__7602 = arguments.length;
-switch (G__7602) {
+var G__12044 = arguments.length;
+switch (G__12044) {
 case 1:
 return clojure.set.difference.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -176,23 +176,23 @@ return clojure.set.difference.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(ar
 
 break;
 default:
-var args_arr__5794__auto__ = [];
-var len__5769__auto___7766 = arguments.length;
-var i__5770__auto___7767 = (0);
+var args_arr__5901__auto__ = [];
+var len__5876__auto___12185 = arguments.length;
+var i__5877__auto___12186 = (0);
 while(true){
-if((i__5770__auto___7767 < len__5769__auto___7766)){
-args_arr__5794__auto__.push((arguments[i__5770__auto___7767]));
+if((i__5877__auto___12186 < len__5876__auto___12185)){
+args_arr__5901__auto__.push((arguments[i__5877__auto___12186]));
 
-var G__7771 = (i__5770__auto___7767 + (1));
-i__5770__auto___7767 = G__7771;
+var G__12187 = (i__5877__auto___12186 + (1));
+i__5877__auto___12186 = G__12187;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5795__auto__ = (new cljs.core.IndexedSeq(args_arr__5794__auto__.slice((2)),(0),null));
-return clojure.set.difference.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5795__auto__);
+var argseq__5902__auto__ = ((((2) < args_arr__5901__auto__.length))?(new cljs.core.IndexedSeq(args_arr__5901__auto__.slice((2)),(0),null)):null);
+return clojure.set.difference.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5902__auto__);
 
 }
 });
@@ -220,13 +220,13 @@ return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(clojure.set.difference,s1,
 }));
 
 /** @this {Function} */
-(clojure.set.difference.cljs$lang$applyTo = (function (seq7599){
-var G__7600 = cljs.core.first(seq7599);
-var seq7599__$1 = cljs.core.next(seq7599);
-var G__7601 = cljs.core.first(seq7599__$1);
-var seq7599__$2 = cljs.core.next(seq7599__$1);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__7600,G__7601,seq7599__$2);
+(clojure.set.difference.cljs$lang$applyTo = (function (seq12041){
+var G__12042 = cljs.core.first(seq12041);
+var seq12041__$1 = cljs.core.next(seq12041);
+var G__12043 = cljs.core.first(seq12041__$1);
+var seq12041__$2 = cljs.core.next(seq12041__$1);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__12042,G__12043,seq12041__$2);
 }));
 
 (clojure.set.difference.cljs$lang$maxFixedArity = (2));
@@ -247,18 +247,18 @@ return cljs.core.disj.cljs$core$IFn$_invoke$arity$2(s,k);
  * Returns a rel of the elements of xrel with only the keys in ks
  */
 clojure.set.project = (function clojure$set$project(xrel,ks){
-return cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__7608_SHARP_){
-return cljs.core.select_keys(p1__7608_SHARP_,ks);
+return cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__12063_SHARP_){
+return cljs.core.select_keys(p1__12063_SHARP_,ks);
 }),xrel));
 });
 /**
  * Returns the map with the keys in kmap renamed to the vals in kmap
  */
 clojure.set.rename_keys = (function clojure$set$rename_keys(map,kmap){
-return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (m,p__7610){
-var vec__7613 = p__7610;
-var old = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__7613,(0),null);
-var new$ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__7613,(1),null);
+return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (m,p__12067){
+var vec__12068 = p__12067;
+var old = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__12068,(0),null);
+var new$ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__12068,(1),null);
 if(cljs.core.contains_QMARK_(map,old)){
 return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(m,new$,cljs.core.get.cljs$core$IFn$_invoke$arity$2(map,old));
 } else {
@@ -270,8 +270,8 @@ return m;
  * Returns a rel of the maps in xrel with the keys in kmap renamed to the vals in kmap
  */
 clojure.set.rename = (function clojure$set$rename(xrel,kmap){
-return cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__7624_SHARP_){
-return clojure.set.rename_keys(p1__7624_SHARP_,kmap);
+return cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__12075_SHARP_){
+return clojure.set.rename_keys(p1__12075_SHARP_,kmap);
 }),xrel));
 });
 /**
@@ -298,8 +298,8 @@ return cljs.core.assoc_BANG_.cljs$core$IFn$_invoke$arity$3(m__$1,v,k);
  *   keys.
  */
 clojure.set.join = (function clojure$set$join(var_args){
-var G__7632 = arguments.length;
-switch (G__7632) {
+var G__12101 = arguments.length;
+switch (G__12101) {
 case 2:
 return clojure.set.join.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(arguments[(1)]));
 
@@ -309,7 +309,7 @@ return clojure.set.join.cljs$core$IFn$_invoke$arity$3((arguments[(0)]),(argument
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -317,17 +317,17 @@ throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(
 (clojure.set.join.cljs$core$IFn$_invoke$arity$2 = (function (xrel,yrel){
 if(((cljs.core.seq(xrel)) && (cljs.core.seq(yrel)))){
 var ks = clojure.set.intersection.cljs$core$IFn$_invoke$arity$2(cljs.core.set(cljs.core.keys(cljs.core.first(xrel))),cljs.core.set(cljs.core.keys(cljs.core.first(yrel))));
-var vec__7642 = (((cljs.core.count(xrel) <= cljs.core.count(yrel)))?new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [xrel,yrel], null):new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [yrel,xrel], null));
-var r = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__7642,(0),null);
-var s = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__7642,(1),null);
+var vec__12110 = (((cljs.core.count(xrel) <= cljs.core.count(yrel)))?new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [xrel,yrel], null):new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [yrel,xrel], null));
+var r = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__12110,(0),null);
+var s = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__12110,(1),null);
 var idx = clojure.set.index(r,ks);
 return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (ret,x){
-var found = (function (){var G__7646 = cljs.core.select_keys(x,ks);
-return (idx.cljs$core$IFn$_invoke$arity$1 ? idx.cljs$core$IFn$_invoke$arity$1(G__7646) : idx.call(null,G__7646));
+var found = (function (){var G__12116 = cljs.core.select_keys(x,ks);
+return (idx.cljs$core$IFn$_invoke$arity$1 ? idx.cljs$core$IFn$_invoke$arity$1(G__12116) : idx.call(null,G__12116));
 })();
 if(cljs.core.truth_(found)){
-return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (p1__7626_SHARP_,p2__7628_SHARP_){
-return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(p1__7626_SHARP_,cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([p2__7628_SHARP_,x], 0)));
+return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (p1__12093_SHARP_,p2__12094_SHARP_){
+return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(p1__12093_SHARP_,cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([p2__12094_SHARP_,x], 0)));
 }),ret,found);
 } else {
 return ret;
@@ -339,18 +339,18 @@ return cljs.core.PersistentHashSet.EMPTY;
 }));
 
 (clojure.set.join.cljs$core$IFn$_invoke$arity$3 = (function (xrel,yrel,km){
-var vec__7650 = (((cljs.core.count(xrel) <= cljs.core.count(yrel)))?new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [xrel,yrel,clojure.set.map_invert(km)], null):new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [yrel,xrel,km], null));
-var r = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__7650,(0),null);
-var s = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__7650,(1),null);
-var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__7650,(2),null);
+var vec__12121 = (((cljs.core.count(xrel) <= cljs.core.count(yrel)))?new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [xrel,yrel,clojure.set.map_invert(km)], null):new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [yrel,xrel,km], null));
+var r = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__12121,(0),null);
+var s = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__12121,(1),null);
+var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__12121,(2),null);
 var idx = clojure.set.index(r,cljs.core.vals(k));
 return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (ret,x){
-var found = (function (){var G__7659 = clojure.set.rename_keys(cljs.core.select_keys(x,cljs.core.keys(k)),k);
-return (idx.cljs$core$IFn$_invoke$arity$1 ? idx.cljs$core$IFn$_invoke$arity$1(G__7659) : idx.call(null,G__7659));
+var found = (function (){var G__12126 = clojure.set.rename_keys(cljs.core.select_keys(x,cljs.core.keys(k)),k);
+return (idx.cljs$core$IFn$_invoke$arity$1 ? idx.cljs$core$IFn$_invoke$arity$1(G__12126) : idx.call(null,G__12126));
 })();
 if(cljs.core.truth_(found)){
-return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (p1__7629_SHARP_,p2__7630_SHARP_){
-return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(p1__7629_SHARP_,cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([p2__7630_SHARP_,x], 0)));
+return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (p1__12097_SHARP_,p2__12098_SHARP_){
+return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(p1__12097_SHARP_,cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([p2__12098_SHARP_,x], 0)));
 }),ret,found);
 } else {
 return ret;
@@ -364,16 +364,16 @@ return ret;
  * Is set1 a subset of set2?
  */
 clojure.set.subset_QMARK_ = (function clojure$set$subset_QMARK_(set1,set2){
-return (((cljs.core.count(set1) <= cljs.core.count(set2))) && (cljs.core.every_QMARK_((function (p1__7666_SHARP_){
-return cljs.core.contains_QMARK_(set2,p1__7666_SHARP_);
+return (((cljs.core.count(set1) <= cljs.core.count(set2))) && (cljs.core.every_QMARK_((function (p1__12129_SHARP_){
+return cljs.core.contains_QMARK_(set2,p1__12129_SHARP_);
 }),set1)));
 });
 /**
  * Is set1 a superset of set2?
  */
 clojure.set.superset_QMARK_ = (function clojure$set$superset_QMARK_(set1,set2){
-return (((cljs.core.count(set1) >= cljs.core.count(set2))) && (cljs.core.every_QMARK_((function (p1__7686_SHARP_){
-return cljs.core.contains_QMARK_(set1,p1__7686_SHARP_);
+return (((cljs.core.count(set1) >= cljs.core.count(set2))) && (cljs.core.every_QMARK_((function (p1__12135_SHARP_){
+return cljs.core.contains_QMARK_(set1,p1__12135_SHARP_);
 }),set2)));
 });
 

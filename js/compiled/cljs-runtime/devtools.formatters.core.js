@@ -1,19 +1,19 @@
 goog.provide('devtools.formatters.core');
 devtools.formatters.core.want_value_QMARK__STAR_ = (function devtools$formatters$core$want_value_QMARK__STAR_(value){
-var and__5043__auto__ = cljs.core.not(devtools.formatters.state.prevent_recursion_QMARK_());
-if(and__5043__auto__){
-var or__5045__auto__ = devtools.formatters.helpers.cljs_value_QMARK_(value);
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var and__5140__auto__ = cljs.core.not(devtools.formatters.state.prevent_recursion_QMARK_());
+if(and__5140__auto__){
+var or__5142__auto__ = devtools.formatters.helpers.cljs_value_QMARK_(value);
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return devtools.formatters.templating.surrogate_QMARK_(value);
 }
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 });
 devtools.formatters.core.header_STAR_ = (function devtools$formatters$core$header_STAR_(value){
-var json_ml = ((devtools.formatters.templating.surrogate_QMARK_(value))?devtools.formatters.templating.render_markup(devtools.formatters.markup._LT_surrogate_header_GT_(value)):(cljs.core.truth_((function (){try{if((!((value == null)))){
+var json_ml = ((devtools.formatters.templating.surrogate_QMARK_(value))?devtools.formatters.templating.render_markup(devtools.formatters.markup._LT_surrogate_header_GT_(value)):(((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$format$IDevtoolsFormat$)))){
 return true;
 } else {
@@ -26,9 +26,9 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.format.IDevtoolsFormat,value);
 }
-}catch (e13649){var _e__7942__auto__ = e13649;
+}catch (e19462){var _e__12160__auto__ = e19462;
 return false;
-}})())?devtools.format._header(value):(cljs.core.truth_((function (){try{if((!((value == null)))){
+}})())?devtools.format._header(value):(((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$protocols$IFormat$)))){
 return true;
 } else {
@@ -41,7 +41,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.protocols.IFormat,value);
 }
-}catch (e13659){var _e__7942__auto__ = e13659;
+}catch (e19464){var _e__12160__auto__ = e19464;
 return false;
 }})())?devtools.protocols._header(value):devtools.formatters.templating.render_markup(devtools.formatters.markup._LT_header_GT_(value))
 )));
@@ -51,7 +51,7 @@ devtools.formatters.core.has_body_STAR_ = (function devtools$formatters$core$has
 if(cljs.core.truth_(devtools.formatters.budgeting.was_over_budget_QMARK__BANG_(value))){
 return false;
 } else {
-return cljs.core.boolean$(((devtools.formatters.templating.surrogate_QMARK_(value))?(!((devtools.formatters.templating.get_surrogate_body(value) == null))):(cljs.core.truth_((function (){try{if((!((value == null)))){
+return cljs.core.boolean$(((devtools.formatters.templating.surrogate_QMARK_(value))?(!((devtools.formatters.templating.get_surrogate_body(value) == null))):(((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$format$IDevtoolsFormat$)))){
 return true;
 } else {
@@ -64,9 +64,9 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.format.IDevtoolsFormat,value);
 }
-}catch (e13675){var _e__7942__auto__ = e13675;
+}catch (e19478){var _e__12160__auto__ = e19478;
 return false;
-}})())?devtools.format._has_body(value):(cljs.core.truth_((function (){try{if((!((value == null)))){
+}})())?devtools.format._has_body(value):(((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$protocols$IFormat$)))){
 return true;
 } else {
@@ -79,7 +79,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.protocols.IFormat,value);
 }
-}catch (e13680){var _e__7942__auto__ = e13680;
+}catch (e19481){var _e__12160__auto__ = e19481;
 return false;
 }})())?devtools.protocols._has_body(value):false
 ))));
@@ -91,7 +91,7 @@ devtools.formatters.state.update_current_state_BANG_(devtools.formatters.state.r
 if(devtools.formatters.templating.surrogate_QMARK_(value)){
 return devtools.formatters.templating.render_markup(devtools.formatters.markup._LT_surrogate_body_GT_(value));
 } else {
-if(cljs.core.truth_((function (){try{if((!((value == null)))){
+if((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$format$IDevtoolsFormat$)))){
 return true;
 } else {
@@ -104,12 +104,12 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.format.IDevtoolsFormat,value);
 }
-}catch (e13685){var _e__7942__auto__ = e13685;
+}catch (e19483){var _e__12160__auto__ = e19483;
 return false;
-}})())){
+}})()){
 return devtools.format._body(value);
 } else {
-if(cljs.core.truth_((function (){try{if((!((value == null)))){
+if((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$protocols$IFormat$)))){
 return true;
 } else {
@@ -122,9 +122,9 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.protocols.IFormat,value);
 }
-}catch (e13688){var _e__7942__auto__ = e13688;
+}catch (e19485){var _e__12160__auto__ = e19485;
 return false;
-}})())){
+}})()){
 return devtools.protocols._body(value);
 } else {
 return null;
@@ -134,18 +134,18 @@ return null;
 });
 devtools.formatters.core.config_wrapper = (function devtools$formatters$core$config_wrapper(raw_fn){
 return (function (value,config){
-var _STAR_current_state_STAR__orig_val__13692 = devtools.formatters.state._STAR_current_state_STAR_;
-var _STAR_current_state_STAR__temp_val__13693 = (function (){var or__5045__auto__ = config;
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var _STAR_current_state_STAR__orig_val__19487 = devtools.formatters.state._STAR_current_state_STAR_;
+var _STAR_current_state_STAR__temp_val__19488 = (function (){var or__5142__auto__ = config;
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return devtools.formatters.state.get_default_state();
 }
 })();
-(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__temp_val__13693);
+(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__temp_val__19488);
 
 try{return (raw_fn.cljs$core$IFn$_invoke$arity$1 ? raw_fn.cljs$core$IFn$_invoke$arity$1(value) : raw_fn.call(null,value));
-}finally {(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__orig_val__13692);
+}finally {(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__orig_val__19487);
 }});
 });
 devtools.formatters.core.want_value_QMARK_ = devtools.formatters.core.config_wrapper(devtools.formatters.core.want_value_QMARK__STAR_);
@@ -154,44 +154,44 @@ devtools.formatters.core.has_body = devtools.formatters.core.config_wrapper(devt
 devtools.formatters.core.body = devtools.formatters.core.config_wrapper(devtools.formatters.core.body_STAR_);
 devtools.formatters.core.wrap_with_exception_guard = (function devtools$formatters$core$wrap_with_exception_guard(f){
 return (function() { 
-var G__13711__delegate = function (args){
+var G__19612__delegate = function (args){
 try{return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(f,args);
-}catch (e13697){var e = e13697;
+}catch (e19575){var e = e19575;
 devtools.reporter.report_internal_error_BANG_.cljs$core$IFn$_invoke$arity$variadic(e,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["an exception was raised during value formatting"], 0));
 
 return null;
 }};
-var G__13711 = function (var_args){
+var G__19612 = function (var_args){
 var args = null;
 if (arguments.length > 0) {
-var G__13712__i = 0, G__13712__a = new Array(arguments.length -  0);
-while (G__13712__i < G__13712__a.length) {G__13712__a[G__13712__i] = arguments[G__13712__i + 0]; ++G__13712__i;}
-  args = new cljs.core.IndexedSeq(G__13712__a,0,null);
+var G__19614__i = 0, G__19614__a = new Array(arguments.length -  0);
+while (G__19614__i < G__19614__a.length) {G__19614__a[G__19614__i] = arguments[G__19614__i + 0]; ++G__19614__i;}
+  args = new cljs.core.IndexedSeq(G__19614__a,0,null);
 } 
-return G__13711__delegate.call(this,args);};
-G__13711.cljs$lang$maxFixedArity = 0;
-G__13711.cljs$lang$applyTo = (function (arglist__13713){
-var args = cljs.core.seq(arglist__13713);
-return G__13711__delegate(args);
+return G__19612__delegate.call(this,args);};
+G__19612.cljs$lang$maxFixedArity = 0;
+G__19612.cljs$lang$applyTo = (function (arglist__19615){
+var args = cljs.core.seq(arglist__19615);
+return G__19612__delegate(args);
 });
-G__13711.cljs$core$IFn$_invoke$arity$variadic = G__13711__delegate;
-return G__13711;
+G__19612.cljs$core$IFn$_invoke$arity$variadic = G__19612__delegate;
+return G__19612;
 })()
 ;
 });
 devtools.formatters.core.build_api_call = (function devtools$formatters$core$build_api_call(raw_fn,pre_handler_key,post_handler_key){
 
 var handler = (function (value,config){
-var pre_handler = (function (){var or__5045__auto__ = devtools.prefs.pref(pre_handler_key);
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var pre_handler = (function (){var or__5142__auto__ = devtools.prefs.pref(pre_handler_key);
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return cljs.core.identity;
 }
 })();
-var post_handler = (function (){var or__5045__auto__ = devtools.prefs.pref(post_handler_key);
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var post_handler = (function (){var or__5142__auto__ = devtools.prefs.pref(post_handler_key);
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return cljs.core.identity;
 }

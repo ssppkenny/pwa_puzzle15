@@ -1,7 +1,7 @@
 goog.provide('re_frame.interop');
 re_frame.interop.on_load = (function re_frame$interop$on_load(listener){
 try{return goog.events.listen(self,"load",listener);
-}catch (e11279){var _ = e11279;
+}catch (e23075){var _ = e23075;
 return null;
 }});
 re_frame.interop.next_tick = goog.async.nextTick;
@@ -69,18 +69,18 @@ return Date.now();
  */
 re_frame.interop.reagent_id = (function re_frame$interop$reagent_id(reactive_val){
 if((((!((reactive_val == null))))?((((false) || ((cljs.core.PROTOCOL_SENTINEL === reactive_val.reagent$ratom$IReactiveAtom$))))?true:false):false)){
-return [(function (){var pred__11308 = cljs.core.instance_QMARK_;
-var expr__11309 = reactive_val;
-if(cljs.core.truth_((pred__11308.cljs$core$IFn$_invoke$arity$2 ? pred__11308.cljs$core$IFn$_invoke$arity$2(reagent.ratom.RAtom,expr__11309) : pred__11308.call(null,reagent.ratom.RAtom,expr__11309)))){
+return (""+cljs.core.str.cljs$core$IFn$_invoke$arity$1((function (){var pred__23111 = cljs.core.instance_QMARK_;
+var expr__23112 = reactive_val;
+if(cljs.core.truth_((pred__23111.cljs$core$IFn$_invoke$arity$2 ? pred__23111.cljs$core$IFn$_invoke$arity$2(reagent.ratom.RAtom,expr__23112) : pred__23111.call(null,reagent.ratom.RAtom,expr__23112)))){
 return "ra";
 } else {
-if(cljs.core.truth_((pred__11308.cljs$core$IFn$_invoke$arity$2 ? pred__11308.cljs$core$IFn$_invoke$arity$2(reagent.ratom.RCursor,expr__11309) : pred__11308.call(null,reagent.ratom.RCursor,expr__11309)))){
+if(cljs.core.truth_((pred__23111.cljs$core$IFn$_invoke$arity$2 ? pred__23111.cljs$core$IFn$_invoke$arity$2(reagent.ratom.RCursor,expr__23112) : pred__23111.call(null,reagent.ratom.RCursor,expr__23112)))){
 return "rc";
 } else {
-if(cljs.core.truth_((pred__11308.cljs$core$IFn$_invoke$arity$2 ? pred__11308.cljs$core$IFn$_invoke$arity$2(reagent.ratom.Reaction,expr__11309) : pred__11308.call(null,reagent.ratom.Reaction,expr__11309)))){
+if(cljs.core.truth_((pred__23111.cljs$core$IFn$_invoke$arity$2 ? pred__23111.cljs$core$IFn$_invoke$arity$2(reagent.ratom.Reaction,expr__23112) : pred__23111.call(null,reagent.ratom.Reaction,expr__23112)))){
 return "rx";
 } else {
-if(cljs.core.truth_((pred__11308.cljs$core$IFn$_invoke$arity$2 ? pred__11308.cljs$core$IFn$_invoke$arity$2(reagent.ratom.Track,expr__11309) : pred__11308.call(null,reagent.ratom.Track,expr__11309)))){
+if(cljs.core.truth_((pred__23111.cljs$core$IFn$_invoke$arity$2 ? pred__23111.cljs$core$IFn$_invoke$arity$2(reagent.ratom.Track,expr__23112) : pred__23111.call(null,reagent.ratom.Track,expr__23112)))){
 return "tr";
 } else {
 return "other";
@@ -88,7 +88,7 @@ return "other";
 }
 }
 }
-})(),cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.hash(reactive_val))].join('');
+})())+cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.hash(reactive_val)));
 } else {
 return null;
 }

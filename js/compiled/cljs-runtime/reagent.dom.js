@@ -10,14 +10,14 @@ cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(reagent.dom.roots,cljs.core.d
 return module$node_modules$react_dom$index.unmountComponentAtNode(container);
 });
 reagent.dom.render_comp = (function reagent$dom$render_comp(comp,container,callback){
-var _STAR_always_update_STAR__orig_val__11021 = reagent.impl.util._STAR_always_update_STAR_;
-var _STAR_always_update_STAR__temp_val__11022 = true;
-(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__temp_val__11022);
+var _STAR_always_update_STAR__orig_val__22818 = reagent.impl.util._STAR_always_update_STAR_;
+var _STAR_always_update_STAR__temp_val__22819 = true;
+(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__temp_val__22819);
 
 try{return module$node_modules$react_dom$index.render((comp.cljs$core$IFn$_invoke$arity$0 ? comp.cljs$core$IFn$_invoke$arity$0() : comp.call(null)),container,(function (){
-var _STAR_always_update_STAR__orig_val__11026 = reagent.impl.util._STAR_always_update_STAR_;
-var _STAR_always_update_STAR__temp_val__11027 = false;
-(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__temp_val__11027);
+var _STAR_always_update_STAR__orig_val__22822 = reagent.impl.util._STAR_always_update_STAR_;
+var _STAR_always_update_STAR__temp_val__22823 = false;
+(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__temp_val__22823);
 
 try{cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(reagent.dom.roots,cljs.core.assoc,container,comp);
 
@@ -28,9 +28,9 @@ return (callback.cljs$core$IFn$_invoke$arity$0 ? callback.cljs$core$IFn$_invoke$
 } else {
 return null;
 }
-}finally {(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__orig_val__11026);
+}finally {(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__orig_val__22822);
 }}));
-}finally {(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__orig_val__11021);
+}finally {(reagent.impl.util._STAR_always_update_STAR_ = _STAR_always_update_STAR__orig_val__22818);
 }});
 reagent.dom.re_render_component = (function reagent$dom$re_render_component(comp,container){
 return reagent.dom.render_comp(comp,container,null);
@@ -45,8 +45,8 @@ return reagent.dom.render_comp(comp,container,null);
  *   Returns the mounted component instance.
  */
 reagent.dom.render = (function reagent$dom$render(var_args){
-var G__11036 = arguments.length;
-switch (G__11036) {
+var G__22841 = arguments.length;
+switch (G__22841) {
 case 2:
 return reagent.dom.render.cljs$core$IFn$_invoke$arity$2((arguments[(0)]),(arguments[(1)]));
 
@@ -56,7 +56,7 @@ return reagent.dom.render.cljs$core$IFn$_invoke$arity$3((arguments[(0)]),(argume
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -68,9 +68,9 @@ return reagent.dom.render.cljs$core$IFn$_invoke$arity$3(comp,container,reagent.i
 (reagent.dom.render.cljs$core$IFn$_invoke$arity$3 = (function (comp,container,callback_or_compiler){
 reagent.ratom.flush_BANG_();
 
-var vec__11039 = ((cljs.core.fn_QMARK_(callback_or_compiler))?new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [reagent.impl.template.default_compiler,callback_or_compiler], null):new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [callback_or_compiler,new cljs.core.Keyword(null,"callback","callback",-705136228).cljs$core$IFn$_invoke$arity$1(callback_or_compiler)], null));
-var compiler = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__11039,(0),null);
-var callback = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__11039,(1),null);
+var vec__22851 = ((cljs.core.fn_QMARK_(callback_or_compiler))?new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [reagent.impl.template.default_compiler,callback_or_compiler], null):new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [callback_or_compiler,new cljs.core.Keyword(null,"callback","callback",-705136228).cljs$core$IFn$_invoke$arity$1(callback_or_compiler)], null));
+var compiler = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__22851,(0),null);
+var callback = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__22851,(1),null);
 var f = (function (){
 return reagent.impl.protocols.as_element(compiler,((cljs.core.fn_QMARK_(comp))?(comp.cljs$core$IFn$_invoke$arity$0 ? comp.cljs$core$IFn$_invoke$arity$0() : comp.call(null)):comp));
 });
@@ -105,57 +105,57 @@ return module$node_modules$react_dom$index.findDOMNode(this$);
 reagent.dom.force_update_all = (function reagent$dom$force_update_all(){
 reagent.ratom.flush_BANG_();
 
-var seq__11046_11072 = cljs.core.seq(cljs.core.deref(reagent.dom.roots));
-var chunk__11047_11073 = null;
-var count__11048_11074 = (0);
-var i__11049_11075 = (0);
+var seq__22868_22916 = cljs.core.seq(cljs.core.deref(reagent.dom.roots));
+var chunk__22869_22917 = null;
+var count__22870_22918 = (0);
+var i__22871_22919 = (0);
 while(true){
-if((i__11049_11075 < count__11048_11074)){
-var vec__11058_11076 = chunk__11047_11073.cljs$core$IIndexed$_nth$arity$2(null,i__11049_11075);
-var container_11077 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__11058_11076,(0),null);
-var comp_11078 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__11058_11076,(1),null);
-reagent.dom.re_render_component(comp_11078,container_11077);
+if((i__22871_22919 < count__22870_22918)){
+var vec__22892_22920 = chunk__22869_22917.cljs$core$IIndexed$_nth$arity$2(null,i__22871_22919);
+var container_22921 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__22892_22920,(0),null);
+var comp_22922 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__22892_22920,(1),null);
+reagent.dom.re_render_component(comp_22922,container_22921);
 
 
-var G__11079 = seq__11046_11072;
-var G__11080 = chunk__11047_11073;
-var G__11081 = count__11048_11074;
-var G__11082 = (i__11049_11075 + (1));
-seq__11046_11072 = G__11079;
-chunk__11047_11073 = G__11080;
-count__11048_11074 = G__11081;
-i__11049_11075 = G__11082;
+var G__22923 = seq__22868_22916;
+var G__22924 = chunk__22869_22917;
+var G__22925 = count__22870_22918;
+var G__22926 = (i__22871_22919 + (1));
+seq__22868_22916 = G__22923;
+chunk__22869_22917 = G__22924;
+count__22870_22918 = G__22925;
+i__22871_22919 = G__22926;
 continue;
 } else {
-var temp__5804__auto___11084 = cljs.core.seq(seq__11046_11072);
-if(temp__5804__auto___11084){
-var seq__11046_11085__$1 = temp__5804__auto___11084;
-if(cljs.core.chunked_seq_QMARK_(seq__11046_11085__$1)){
-var c__5568__auto___11086 = cljs.core.chunk_first(seq__11046_11085__$1);
-var G__11087 = cljs.core.chunk_rest(seq__11046_11085__$1);
-var G__11088 = c__5568__auto___11086;
-var G__11089 = cljs.core.count(c__5568__auto___11086);
-var G__11090 = (0);
-seq__11046_11072 = G__11087;
-chunk__11047_11073 = G__11088;
-count__11048_11074 = G__11089;
-i__11049_11075 = G__11090;
+var temp__5825__auto___22927 = cljs.core.seq(seq__22868_22916);
+if(temp__5825__auto___22927){
+var seq__22868_22928__$1 = temp__5825__auto___22927;
+if(cljs.core.chunked_seq_QMARK_(seq__22868_22928__$1)){
+var c__5673__auto___22933 = cljs.core.chunk_first(seq__22868_22928__$1);
+var G__22934 = cljs.core.chunk_rest(seq__22868_22928__$1);
+var G__22935 = c__5673__auto___22933;
+var G__22936 = cljs.core.count(c__5673__auto___22933);
+var G__22937 = (0);
+seq__22868_22916 = G__22934;
+chunk__22869_22917 = G__22935;
+count__22870_22918 = G__22936;
+i__22871_22919 = G__22937;
 continue;
 } else {
-var vec__11063_11091 = cljs.core.first(seq__11046_11085__$1);
-var container_11092 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__11063_11091,(0),null);
-var comp_11093 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__11063_11091,(1),null);
-reagent.dom.re_render_component(comp_11093,container_11092);
+var vec__22900_22938 = cljs.core.first(seq__22868_22928__$1);
+var container_22939 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__22900_22938,(0),null);
+var comp_22940 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__22900_22938,(1),null);
+reagent.dom.re_render_component(comp_22940,container_22939);
 
 
-var G__11094 = cljs.core.next(seq__11046_11085__$1);
-var G__11095 = null;
-var G__11096 = (0);
-var G__11097 = (0);
-seq__11046_11072 = G__11094;
-chunk__11047_11073 = G__11095;
-count__11048_11074 = G__11096;
-i__11049_11075 = G__11097;
+var G__22941 = cljs.core.next(seq__22868_22928__$1);
+var G__22942 = null;
+var G__22943 = (0);
+var G__22944 = (0);
+seq__22868_22916 = G__22941;
+chunk__22869_22917 = G__22942;
+count__22870_22918 = G__22943;
+i__22871_22919 = G__22944;
 continue;
 }
 } else {

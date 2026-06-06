@@ -1,3 +1,4 @@
+// Simple offline service worker for PWA capability
 const CACHE_NAME = 'pz15-cache-v1';
 const ASSETS_TO_CACHE = [
   '/',
@@ -7,6 +8,7 @@ const ASSETS_TO_CACHE = [
   '/css/style.css',
   '/icons/icon-192x192.png',
   '/icons/icon-512x512.png',
+  // Images (add more if needed)
   '/images/empty.png',
   '/images/t1.png', '/images/t2.png', '/images/t3.png', '/images/t4.png',
   '/images/t5.png', '/images/t6.png', '/images/t7.png', '/images/t8.png',

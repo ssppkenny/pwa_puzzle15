@@ -5,15 +5,15 @@ goog.provide('cljs.tools.reader.reader_types');
  */
 cljs.tools.reader.reader_types.Reader = function(){};
 
-var cljs$tools$reader$reader_types$Reader$read_char$dyn_13359 = (function (reader){
-var x__5393__auto__ = (((reader == null))?null:reader);
-var m__5394__auto__ = (cljs.tools.reader.reader_types.read_char[goog.typeOf(x__5393__auto__)]);
-if((!((m__5394__auto__ == null)))){
-return (m__5394__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5394__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5394__auto__.call(null,reader));
+var cljs$tools$reader$reader_types$Reader$read_char$dyn_24158 = (function (reader){
+var x__5498__auto__ = (((reader == null))?null:reader);
+var m__5499__auto__ = (cljs.tools.reader.reader_types.read_char[goog.typeOf(x__5498__auto__)]);
+if((!((m__5499__auto__ == null)))){
+return (m__5499__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5499__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5499__auto__.call(null,reader));
 } else {
-var m__5392__auto__ = (cljs.tools.reader.reader_types.read_char["_"]);
-if((!((m__5392__auto__ == null)))){
-return (m__5392__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5392__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5392__auto__.call(null,reader));
+var m__5497__auto__ = (cljs.tools.reader.reader_types.read_char["_"]);
+if((!((m__5497__auto__ == null)))){
+return (m__5497__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5497__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5497__auto__.call(null,reader));
 } else {
 throw cljs.core.missing_protocol("Reader.read-char",reader);
 }
@@ -26,19 +26,19 @@ cljs.tools.reader.reader_types.read_char = (function cljs$tools$reader$reader_ty
 if((((!((reader == null)))) && ((!((reader.cljs$tools$reader$reader_types$Reader$read_char$arity$1 == null)))))){
 return reader.cljs$tools$reader$reader_types$Reader$read_char$arity$1(reader);
 } else {
-return cljs$tools$reader$reader_types$Reader$read_char$dyn_13359(reader);
+return cljs$tools$reader$reader_types$Reader$read_char$dyn_24158(reader);
 }
 });
 
-var cljs$tools$reader$reader_types$Reader$peek_char$dyn_13361 = (function (reader){
-var x__5393__auto__ = (((reader == null))?null:reader);
-var m__5394__auto__ = (cljs.tools.reader.reader_types.peek_char[goog.typeOf(x__5393__auto__)]);
-if((!((m__5394__auto__ == null)))){
-return (m__5394__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5394__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5394__auto__.call(null,reader));
+var cljs$tools$reader$reader_types$Reader$peek_char$dyn_24171 = (function (reader){
+var x__5498__auto__ = (((reader == null))?null:reader);
+var m__5499__auto__ = (cljs.tools.reader.reader_types.peek_char[goog.typeOf(x__5498__auto__)]);
+if((!((m__5499__auto__ == null)))){
+return (m__5499__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5499__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5499__auto__.call(null,reader));
 } else {
-var m__5392__auto__ = (cljs.tools.reader.reader_types.peek_char["_"]);
-if((!((m__5392__auto__ == null)))){
-return (m__5392__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5392__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5392__auto__.call(null,reader));
+var m__5497__auto__ = (cljs.tools.reader.reader_types.peek_char["_"]);
+if((!((m__5497__auto__ == null)))){
+return (m__5497__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5497__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5497__auto__.call(null,reader));
 } else {
 throw cljs.core.missing_protocol("Reader.peek-char",reader);
 }
@@ -51,7 +51,7 @@ cljs.tools.reader.reader_types.peek_char = (function cljs$tools$reader$reader_ty
 if((((!((reader == null)))) && ((!((reader.cljs$tools$reader$reader_types$Reader$peek_char$arity$1 == null)))))){
 return reader.cljs$tools$reader$reader_types$Reader$peek_char$arity$1(reader);
 } else {
-return cljs$tools$reader$reader_types$Reader$peek_char$dyn_13361(reader);
+return cljs$tools$reader$reader_types$Reader$peek_char$dyn_24171(reader);
 }
 });
 
@@ -61,15 +61,15 @@ return cljs$tools$reader$reader_types$Reader$peek_char$dyn_13361(reader);
  */
 cljs.tools.reader.reader_types.IPushbackReader = function(){};
 
-var cljs$tools$reader$reader_types$IPushbackReader$unread$dyn_13366 = (function (reader,ch){
-var x__5393__auto__ = (((reader == null))?null:reader);
-var m__5394__auto__ = (cljs.tools.reader.reader_types.unread[goog.typeOf(x__5393__auto__)]);
-if((!((m__5394__auto__ == null)))){
-return (m__5394__auto__.cljs$core$IFn$_invoke$arity$2 ? m__5394__auto__.cljs$core$IFn$_invoke$arity$2(reader,ch) : m__5394__auto__.call(null,reader,ch));
+var cljs$tools$reader$reader_types$IPushbackReader$unread$dyn_24180 = (function (reader,ch){
+var x__5498__auto__ = (((reader == null))?null:reader);
+var m__5499__auto__ = (cljs.tools.reader.reader_types.unread[goog.typeOf(x__5498__auto__)]);
+if((!((m__5499__auto__ == null)))){
+return (m__5499__auto__.cljs$core$IFn$_invoke$arity$2 ? m__5499__auto__.cljs$core$IFn$_invoke$arity$2(reader,ch) : m__5499__auto__.call(null,reader,ch));
 } else {
-var m__5392__auto__ = (cljs.tools.reader.reader_types.unread["_"]);
-if((!((m__5392__auto__ == null)))){
-return (m__5392__auto__.cljs$core$IFn$_invoke$arity$2 ? m__5392__auto__.cljs$core$IFn$_invoke$arity$2(reader,ch) : m__5392__auto__.call(null,reader,ch));
+var m__5497__auto__ = (cljs.tools.reader.reader_types.unread["_"]);
+if((!((m__5497__auto__ == null)))){
+return (m__5497__auto__.cljs$core$IFn$_invoke$arity$2 ? m__5497__auto__.cljs$core$IFn$_invoke$arity$2(reader,ch) : m__5497__auto__.call(null,reader,ch));
 } else {
 throw cljs.core.missing_protocol("IPushbackReader.unread",reader);
 }
@@ -82,7 +82,7 @@ cljs.tools.reader.reader_types.unread = (function cljs$tools$reader$reader_types
 if((((!((reader == null)))) && ((!((reader.cljs$tools$reader$reader_types$IPushbackReader$unread$arity$2 == null)))))){
 return reader.cljs$tools$reader$reader_types$IPushbackReader$unread$arity$2(reader,ch);
 } else {
-return cljs$tools$reader$reader_types$IPushbackReader$unread$dyn_13366(reader,ch);
+return cljs$tools$reader$reader_types$IPushbackReader$unread$dyn_24180(reader,ch);
 }
 });
 
@@ -92,15 +92,15 @@ return cljs$tools$reader$reader_types$IPushbackReader$unread$dyn_13366(reader,ch
  */
 cljs.tools.reader.reader_types.IndexingReader = function(){};
 
-var cljs$tools$reader$reader_types$IndexingReader$get_line_number$dyn_13369 = (function (reader){
-var x__5393__auto__ = (((reader == null))?null:reader);
-var m__5394__auto__ = (cljs.tools.reader.reader_types.get_line_number[goog.typeOf(x__5393__auto__)]);
-if((!((m__5394__auto__ == null)))){
-return (m__5394__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5394__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5394__auto__.call(null,reader));
+var cljs$tools$reader$reader_types$IndexingReader$get_line_number$dyn_24185 = (function (reader){
+var x__5498__auto__ = (((reader == null))?null:reader);
+var m__5499__auto__ = (cljs.tools.reader.reader_types.get_line_number[goog.typeOf(x__5498__auto__)]);
+if((!((m__5499__auto__ == null)))){
+return (m__5499__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5499__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5499__auto__.call(null,reader));
 } else {
-var m__5392__auto__ = (cljs.tools.reader.reader_types.get_line_number["_"]);
-if((!((m__5392__auto__ == null)))){
-return (m__5392__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5392__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5392__auto__.call(null,reader));
+var m__5497__auto__ = (cljs.tools.reader.reader_types.get_line_number["_"]);
+if((!((m__5497__auto__ == null)))){
+return (m__5497__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5497__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5497__auto__.call(null,reader));
 } else {
 throw cljs.core.missing_protocol("IndexingReader.get-line-number",reader);
 }
@@ -113,19 +113,19 @@ cljs.tools.reader.reader_types.get_line_number = (function cljs$tools$reader$rea
 if((((!((reader == null)))) && ((!((reader.cljs$tools$reader$reader_types$IndexingReader$get_line_number$arity$1 == null)))))){
 return reader.cljs$tools$reader$reader_types$IndexingReader$get_line_number$arity$1(reader);
 } else {
-return cljs$tools$reader$reader_types$IndexingReader$get_line_number$dyn_13369(reader);
+return cljs$tools$reader$reader_types$IndexingReader$get_line_number$dyn_24185(reader);
 }
 });
 
-var cljs$tools$reader$reader_types$IndexingReader$get_column_number$dyn_13370 = (function (reader){
-var x__5393__auto__ = (((reader == null))?null:reader);
-var m__5394__auto__ = (cljs.tools.reader.reader_types.get_column_number[goog.typeOf(x__5393__auto__)]);
-if((!((m__5394__auto__ == null)))){
-return (m__5394__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5394__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5394__auto__.call(null,reader));
+var cljs$tools$reader$reader_types$IndexingReader$get_column_number$dyn_24199 = (function (reader){
+var x__5498__auto__ = (((reader == null))?null:reader);
+var m__5499__auto__ = (cljs.tools.reader.reader_types.get_column_number[goog.typeOf(x__5498__auto__)]);
+if((!((m__5499__auto__ == null)))){
+return (m__5499__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5499__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5499__auto__.call(null,reader));
 } else {
-var m__5392__auto__ = (cljs.tools.reader.reader_types.get_column_number["_"]);
-if((!((m__5392__auto__ == null)))){
-return (m__5392__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5392__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5392__auto__.call(null,reader));
+var m__5497__auto__ = (cljs.tools.reader.reader_types.get_column_number["_"]);
+if((!((m__5497__auto__ == null)))){
+return (m__5497__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5497__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5497__auto__.call(null,reader));
 } else {
 throw cljs.core.missing_protocol("IndexingReader.get-column-number",reader);
 }
@@ -138,19 +138,19 @@ cljs.tools.reader.reader_types.get_column_number = (function cljs$tools$reader$r
 if((((!((reader == null)))) && ((!((reader.cljs$tools$reader$reader_types$IndexingReader$get_column_number$arity$1 == null)))))){
 return reader.cljs$tools$reader$reader_types$IndexingReader$get_column_number$arity$1(reader);
 } else {
-return cljs$tools$reader$reader_types$IndexingReader$get_column_number$dyn_13370(reader);
+return cljs$tools$reader$reader_types$IndexingReader$get_column_number$dyn_24199(reader);
 }
 });
 
-var cljs$tools$reader$reader_types$IndexingReader$get_file_name$dyn_13372 = (function (reader){
-var x__5393__auto__ = (((reader == null))?null:reader);
-var m__5394__auto__ = (cljs.tools.reader.reader_types.get_file_name[goog.typeOf(x__5393__auto__)]);
-if((!((m__5394__auto__ == null)))){
-return (m__5394__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5394__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5394__auto__.call(null,reader));
+var cljs$tools$reader$reader_types$IndexingReader$get_file_name$dyn_24205 = (function (reader){
+var x__5498__auto__ = (((reader == null))?null:reader);
+var m__5499__auto__ = (cljs.tools.reader.reader_types.get_file_name[goog.typeOf(x__5498__auto__)]);
+if((!((m__5499__auto__ == null)))){
+return (m__5499__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5499__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5499__auto__.call(null,reader));
 } else {
-var m__5392__auto__ = (cljs.tools.reader.reader_types.get_file_name["_"]);
-if((!((m__5392__auto__ == null)))){
-return (m__5392__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5392__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5392__auto__.call(null,reader));
+var m__5497__auto__ = (cljs.tools.reader.reader_types.get_file_name["_"]);
+if((!((m__5497__auto__ == null)))){
+return (m__5497__auto__.cljs$core$IFn$_invoke$arity$1 ? m__5497__auto__.cljs$core$IFn$_invoke$arity$1(reader) : m__5497__auto__.call(null,reader));
 } else {
 throw cljs.core.missing_protocol("IndexingReader.get-file-name",reader);
 }
@@ -163,7 +163,7 @@ cljs.tools.reader.reader_types.get_file_name = (function cljs$tools$reader$reade
 if((((!((reader == null)))) && ((!((reader.cljs$tools$reader$reader_types$IndexingReader$get_file_name$arity$1 == null)))))){
 return reader.cljs$tools$reader$reader_types$IndexingReader$get_file_name$arity$1(reader);
 } else {
-return cljs$tools$reader$reader_types$IndexingReader$get_file_name$dyn_13372(reader);
+return cljs$tools$reader$reader_types$IndexingReader$get_file_name$dyn_24205(reader);
 }
 });
 
@@ -210,8 +210,8 @@ return new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMP
 
 (cljs.tools.reader.reader_types.StringReader.cljs$lang$ctorStr = "cljs.tools.reader.reader-types/StringReader");
 
-(cljs.tools.reader.reader_types.StringReader.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.tools.reader.reader-types/StringReader");
+(cljs.tools.reader.reader_types.StringReader.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.tools.reader.reader-types/StringReader");
 }));
 
 /**
@@ -241,7 +241,7 @@ var c = (self__.buf[(0)]);
 
 return cljs.tools.reader.impl.utils.char$(c);
 } else {
-var c = cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.readable.read((1)));
+var c = (""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.readable.read((1))));
 if(cljs.core.truth_(c)){
 return cljs.tools.reader.impl.utils.char$(c);
 } else {
@@ -255,7 +255,7 @@ var self__ = this;
 var reader__$1 = this;
 if(cljs.core.truth_(self__.buf)){
 } else {
-(self__.buf = cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.readable.read((1))));
+(self__.buf = (""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.readable.read((1)))));
 }
 
 if(cljs.core.truth_(self__.buf)){
@@ -273,8 +273,8 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 
 (cljs.tools.reader.reader_types.NodeReadableReader.cljs$lang$ctorStr = "cljs.tools.reader.reader-types/NodeReadableReader");
 
-(cljs.tools.reader.reader_types.NodeReadableReader.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.tools.reader.reader-types/NodeReadableReader");
+(cljs.tools.reader.reader_types.NodeReadableReader.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.tools.reader.reader-types/NodeReadableReader");
 }));
 
 /**
@@ -344,8 +344,8 @@ return new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMP
 
 (cljs.tools.reader.reader_types.PushbackReader.cljs$lang$ctorStr = "cljs.tools.reader.reader-types/PushbackReader");
 
-(cljs.tools.reader.reader_types.PushbackReader.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.tools.reader.reader-types/PushbackReader");
+(cljs.tools.reader.reader_types.PushbackReader.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.tools.reader.reader-types/PushbackReader");
 }));
 
 /**
@@ -389,9 +389,9 @@ this.file_name = file_name;
 (cljs.tools.reader.reader_types.IndexingPushbackReader.prototype.cljs$tools$reader$reader_types$Reader$read_char$arity$1 = (function (reader){
 var self__ = this;
 var reader__$1 = this;
-var temp__5804__auto__ = self__.rdr.cljs$tools$reader$reader_types$Reader$read_char$arity$1(null);
-if(cljs.core.truth_(temp__5804__auto__)){
-var ch = temp__5804__auto__;
+var temp__5825__auto__ = self__.rdr.cljs$tools$reader$reader_types$Reader$read_char$arity$1(null);
+if(cljs.core.truth_(temp__5825__auto__)){
+var ch = temp__5825__auto__;
 var ch__$1 = cljs.tools.reader.reader_types.normalize_newline(self__.rdr,ch);
 (self__.prev = self__.line_start_QMARK_);
 
@@ -443,13 +443,13 @@ return self__.rdr.cljs$tools$reader$reader_types$IPushbackReader$unread$arity$2(
 (cljs.tools.reader.reader_types.IndexingPushbackReader.prototype.cljs$tools$reader$reader_types$IndexingReader$get_line_number$arity$1 = (function (reader){
 var self__ = this;
 var reader__$1 = this;
-return (self__.line | (0));
+return (self__.line | 0);
 }));
 
 (cljs.tools.reader.reader_types.IndexingPushbackReader.prototype.cljs$tools$reader$reader_types$IndexingReader$get_column_number$arity$1 = (function (reader){
 var self__ = this;
 var reader__$1 = this;
-return (self__.column | (0));
+return (self__.column | 0);
 }));
 
 (cljs.tools.reader.reader_types.IndexingPushbackReader.prototype.cljs$tools$reader$reader_types$IndexingReader$get_file_name$arity$1 = (function (reader){
@@ -466,8 +466,8 @@ return new cljs.core.PersistentVector(null, 7, 5, cljs.core.PersistentVector.EMP
 
 (cljs.tools.reader.reader_types.IndexingPushbackReader.cljs$lang$ctorStr = "cljs.tools.reader.reader-types/IndexingPushbackReader");
 
-(cljs.tools.reader.reader_types.IndexingPushbackReader.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.tools.reader.reader-types/IndexingPushbackReader");
+(cljs.tools.reader.reader_types.IndexingPushbackReader.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.tools.reader.reader-types/IndexingPushbackReader");
 }));
 
 /**
@@ -490,15 +490,15 @@ return cljs.core.with_meta(obj,cljs.core.merge.cljs$core$IFn$_invoke$arity$varia
  * logging frame.
  */
 cljs.tools.reader.reader_types.peek_source_log = (function cljs$tools$reader$reader_types$peek_source_log(frames){
-return cljs.core.subs.cljs$core$IFn$_invoke$arity$2(cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.core.Keyword(null,"buffer","buffer",617295198).cljs$core$IFn$_invoke$arity$1(frames)),cljs.core.first(new cljs.core.Keyword(null,"offset","offset",296498311).cljs$core$IFn$_invoke$arity$1(frames)));
+return cljs.core.subs.cljs$core$IFn$_invoke$arity$2((""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.core.Keyword(null,"buffer","buffer",617295198).cljs$core$IFn$_invoke$arity$1(frames))),cljs.core.first(new cljs.core.Keyword(null,"offset","offset",296498311).cljs$core$IFn$_invoke$arity$1(frames)));
 });
 /**
  * Logs `char` to all currently active source logging frames.
  */
 cljs.tools.reader.reader_types.log_source_char = (function cljs$tools$reader$reader_types$log_source_char(frames,char$){
-var temp__5804__auto__ = new cljs.core.Keyword(null,"buffer","buffer",617295198).cljs$core$IFn$_invoke$arity$1(frames);
-if(cljs.core.truth_(temp__5804__auto__)){
-var buffer = temp__5804__auto__;
+var temp__5825__auto__ = new cljs.core.Keyword(null,"buffer","buffer",617295198).cljs$core$IFn$_invoke$arity$1(frames);
+if(cljs.core.truth_(temp__5825__auto__)){
+var buffer = temp__5825__auto__;
 return buffer.append(char$);
 } else {
 return null;
@@ -509,10 +509,10 @@ return null;
  * logging frames. Called when pushing a character back.
  */
 cljs.tools.reader.reader_types.drop_last_logged_char = (function cljs$tools$reader$reader_types$drop_last_logged_char(frames){
-var temp__5804__auto__ = new cljs.core.Keyword(null,"buffer","buffer",617295198).cljs$core$IFn$_invoke$arity$1(frames);
-if(cljs.core.truth_(temp__5804__auto__)){
-var buffer = temp__5804__auto__;
-return buffer.set(cljs.core.subs.cljs$core$IFn$_invoke$arity$3(cljs.core.str.cljs$core$IFn$_invoke$arity$1(buffer),(0),(buffer.getLength() - (1))));
+var temp__5825__auto__ = new cljs.core.Keyword(null,"buffer","buffer",617295198).cljs$core$IFn$_invoke$arity$1(frames);
+if(cljs.core.truth_(temp__5825__auto__)){
+var buffer = temp__5825__auto__;
+return buffer.set(cljs.core.subs.cljs$core$IFn$_invoke$arity$3((""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(buffer)),(0),(buffer.getLength() - (1))));
 } else {
 return null;
 }
@@ -539,9 +539,9 @@ this.frames = frames;
 (cljs.tools.reader.reader_types.SourceLoggingPushbackReader.prototype.cljs$tools$reader$reader_types$Reader$read_char$arity$1 = (function (reader){
 var self__ = this;
 var reader__$1 = this;
-var temp__5804__auto__ = self__.rdr.cljs$tools$reader$reader_types$Reader$read_char$arity$1(null);
-if(cljs.core.truth_(temp__5804__auto__)){
-var ch = temp__5804__auto__;
+var temp__5825__auto__ = self__.rdr.cljs$tools$reader$reader_types$Reader$read_char$arity$1(null);
+if(cljs.core.truth_(temp__5825__auto__)){
+var ch = temp__5825__auto__;
 var ch__$1 = cljs.tools.reader.reader_types.normalize_newline(self__.rdr,ch);
 (self__.prev = self__.line_start_QMARK_);
 
@@ -600,13 +600,13 @@ return self__.rdr.cljs$tools$reader$reader_types$IPushbackReader$unread$arity$2(
 (cljs.tools.reader.reader_types.SourceLoggingPushbackReader.prototype.cljs$tools$reader$reader_types$IndexingReader$get_line_number$arity$1 = (function (reader){
 var self__ = this;
 var reader__$1 = this;
-return (self__.line | (0));
+return (self__.line | 0);
 }));
 
 (cljs.tools.reader.reader_types.SourceLoggingPushbackReader.prototype.cljs$tools$reader$reader_types$IndexingReader$get_column_number$arity$1 = (function (reader){
 var self__ = this;
 var reader__$1 = this;
-return (self__.column | (0));
+return (self__.column | 0);
 }));
 
 (cljs.tools.reader.reader_types.SourceLoggingPushbackReader.prototype.cljs$tools$reader$reader_types$IndexingReader$get_file_name$arity$1 = (function (reader){
@@ -623,8 +623,8 @@ return new cljs.core.PersistentVector(null, 8, 5, cljs.core.PersistentVector.EMP
 
 (cljs.tools.reader.reader_types.SourceLoggingPushbackReader.cljs$lang$ctorStr = "cljs.tools.reader.reader-types/SourceLoggingPushbackReader");
 
-(cljs.tools.reader.reader_types.SourceLoggingPushbackReader.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"cljs.tools.reader.reader-types/SourceLoggingPushbackReader");
+(cljs.tools.reader.reader_types.SourceLoggingPushbackReader.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"cljs.tools.reader.reader-types/SourceLoggingPushbackReader");
 }));
 
 /**
@@ -658,8 +658,8 @@ return (new cljs.tools.reader.reader_types.StringReader(s,cljs.core.count(s),(0)
  * Creates a PushbackReader from a given string
  */
 cljs.tools.reader.reader_types.string_push_back_reader = (function cljs$tools$reader$reader_types$string_push_back_reader(var_args){
-var G__13335 = arguments.length;
-switch (G__13335) {
+var G__24042 = arguments.length;
+switch (G__24042) {
 case 1:
 return cljs.tools.reader.reader_types.string_push_back_reader.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -669,7 +669,7 @@ return cljs.tools.reader.reader_types.string_push_back_reader.cljs$core$IFn$_inv
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -691,8 +691,8 @@ return (new cljs.tools.reader.reader_types.PushbackReader((new cljs.tools.reader
  * Creates an IndexingPushbackReader from a given string or PushbackReader
  */
 cljs.tools.reader.reader_types.indexing_push_back_reader = (function cljs$tools$reader$reader_types$indexing_push_back_reader(var_args){
-var G__13339 = arguments.length;
-switch (G__13339) {
+var G__24059 = arguments.length;
+switch (G__24059) {
 case 1:
 return cljs.tools.reader.reader_types.indexing_push_back_reader.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -706,7 +706,7 @@ return cljs.tools.reader.reader_types.indexing_push_back_reader.cljs$core$IFn$_i
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -729,8 +729,8 @@ return (new cljs.tools.reader.reader_types.IndexingPushbackReader(((typeof s_or_
  * Creates a SourceLoggingPushbackReader from a given string or PushbackReader
  */
 cljs.tools.reader.reader_types.source_logging_push_back_reader = (function cljs$tools$reader$reader_types$source_logging_push_back_reader(var_args){
-var G__13347 = arguments.length;
-switch (G__13347) {
+var G__24100 = arguments.length;
+switch (G__24100) {
 case 1:
 return cljs.tools.reader.reader_types.source_logging_push_back_reader.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -744,7 +744,7 @@ return cljs.tools.reader.reader_types.source_logging_push_back_reader.cljs$core$
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -771,12 +771,12 @@ var c = rdr.cljs$tools$reader$reader_types$Reader$read_char$arity$1(null);
 var s = (new goog.string.StringBuffer());
 while(true){
 if(cljs.tools.reader.impl.utils.newline_QMARK_(c)){
-return cljs.core.str.cljs$core$IFn$_invoke$arity$1(s);
+return (""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(s));
 } else {
-var G__13418 = rdr.cljs$tools$reader$reader_types$Reader$read_char$arity$1(null);
-var G__13419 = s.append(c);
-c = G__13418;
-s = G__13419;
+var G__24338 = rdr.cljs$tools$reader$reader_types$Reader$read_char$arity$1(null);
+var G__24339 = s.append(c);
+c = G__24338;
+s = G__24339;
 continue;
 }
 break;

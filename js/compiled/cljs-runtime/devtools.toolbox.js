@@ -6,64 +6,64 @@ goog.provide('devtools.toolbox');
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-devtools.toolbox.t_devtools$toolbox13639 = (function (obj,header,style,tag,meta13640){
+devtools.toolbox.t_devtools$toolbox19428 = (function (obj,header,style,tag,meta19429){
 this.obj = obj;
 this.header = header;
 this.style = style;
 this.tag = tag;
-this.meta13640 = meta13640;
+this.meta19429 = meta19429;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(devtools.toolbox.t_devtools$toolbox13639.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_13641,meta13640__$1){
+(devtools.toolbox.t_devtools$toolbox19428.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_19430,meta19429__$1){
 var self__ = this;
-var _13641__$1 = this;
-return (new devtools.toolbox.t_devtools$toolbox13639(self__.obj,self__.header,self__.style,self__.tag,meta13640__$1));
+var _19430__$1 = this;
+return (new devtools.toolbox.t_devtools$toolbox19428(self__.obj,self__.header,self__.style,self__.tag,meta19429__$1));
 }));
 
-(devtools.toolbox.t_devtools$toolbox13639.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_13641){
+(devtools.toolbox.t_devtools$toolbox19428.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_19430){
 var self__ = this;
-var _13641__$1 = this;
-return self__.meta13640;
+var _19430__$1 = this;
+return self__.meta19429;
 }));
 
-(devtools.toolbox.t_devtools$toolbox13639.prototype.devtools$protocols$IFormat$ = cljs.core.PROTOCOL_SENTINEL);
+(devtools.toolbox.t_devtools$toolbox19428.prototype.devtools$protocols$IFormat$ = cljs.core.PROTOCOL_SENTINEL);
 
-(devtools.toolbox.t_devtools$toolbox13639.prototype.devtools$protocols$IFormat$_header$arity$1 = (function (_){
+(devtools.toolbox.t_devtools$toolbox19428.prototype.devtools$protocols$IFormat$_header$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return devtools.formatters.templating.render_markup(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [self__.tag,self__.style], null),((cljs.core.fn_QMARK_(self__.header))?(self__.header.cljs$core$IFn$_invoke$arity$1 ? self__.header.cljs$core$IFn$_invoke$arity$1(self__.obj) : self__.header.call(null,self__.obj)):self__.header)], null));
 }));
 
-(devtools.toolbox.t_devtools$toolbox13639.prototype.devtools$protocols$IFormat$_has_body$arity$1 = (function (_){
+(devtools.toolbox.t_devtools$toolbox19428.prototype.devtools$protocols$IFormat$_has_body$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return true;
 }));
 
-(devtools.toolbox.t_devtools$toolbox13639.prototype.devtools$protocols$IFormat$_body$arity$1 = (function (_){
+(devtools.toolbox.t_devtools$toolbox19428.prototype.devtools$protocols$IFormat$_body$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return devtools.formatters.templating.render_markup(devtools.formatters.markup._LT_body_GT_(devtools.formatters.markup._LT_standard_body_reference_GT_(self__.obj)));
 }));
 
-(devtools.toolbox.t_devtools$toolbox13639.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"obj","obj",-1672671807,null),new cljs.core.Symbol(null,"header","header",1759972661,null),new cljs.core.Symbol(null,"style","style",1143888791,null),new cljs.core.Symbol(null,"tag","tag",350170304,null),new cljs.core.Symbol(null,"meta13640","meta13640",834545047,null)], null);
+(devtools.toolbox.t_devtools$toolbox19428.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"obj","obj",-1672671807,null),new cljs.core.Symbol(null,"header","header",1759972661,null),new cljs.core.Symbol(null,"style","style",1143888791,null),new cljs.core.Symbol(null,"tag","tag",350170304,null),new cljs.core.Symbol(null,"meta19429","meta19429",-1574208579,null)], null);
 }));
 
-(devtools.toolbox.t_devtools$toolbox13639.cljs$lang$type = true);
+(devtools.toolbox.t_devtools$toolbox19428.cljs$lang$type = true);
 
-(devtools.toolbox.t_devtools$toolbox13639.cljs$lang$ctorStr = "devtools.toolbox/t_devtools$toolbox13639");
+(devtools.toolbox.t_devtools$toolbox19428.cljs$lang$ctorStr = "devtools.toolbox/t_devtools$toolbox19428");
 
-(devtools.toolbox.t_devtools$toolbox13639.cljs$lang$ctorPrWriter = (function (this__5330__auto__,writer__5331__auto__,opt__5332__auto__){
-return cljs.core._write(writer__5331__auto__,"devtools.toolbox/t_devtools$toolbox13639");
+(devtools.toolbox.t_devtools$toolbox19428.cljs$lang$ctorPrWriter = (function (this__5434__auto__,writer__5435__auto__,opt__5436__auto__){
+return cljs.core._write(writer__5435__auto__,"devtools.toolbox/t_devtools$toolbox19428");
 }));
 
 /**
- * Positional factory function for devtools.toolbox/t_devtools$toolbox13639.
+ * Positional factory function for devtools.toolbox/t_devtools$toolbox19428.
  */
-devtools.toolbox.__GT_t_devtools$toolbox13639 = (function devtools$toolbox$__GT_t_devtools$toolbox13639(obj,header,style,tag,meta13640){
-return (new devtools.toolbox.t_devtools$toolbox13639(obj,header,style,tag,meta13640));
+devtools.toolbox.__GT_t_devtools$toolbox19428 = (function devtools$toolbox$__GT_t_devtools$toolbox19428(obj,header,style,tag,meta19429){
+return (new devtools.toolbox.t_devtools$toolbox19428(obj,header,style,tag,meta19429));
 });
 
 
@@ -75,8 +75,8 @@ return (new devtools.toolbox.t_devtools$toolbox13639(obj,header,style,tag,meta13
  *   via disclosure triangle. The header can be styled and you can optionally specify preferred wrapping tag (advanced).
  */
 devtools.toolbox.envelope = (function devtools$toolbox$envelope(var_args){
-var G__13611 = arguments.length;
-switch (G__13611) {
+var G__19426 = arguments.length;
+switch (G__19426) {
 case 1:
 return devtools.toolbox.envelope.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -94,7 +94,7 @@ return devtools.toolbox.envelope.cljs$core$IFn$_invoke$arity$4((arguments[(0)]),
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -112,7 +112,7 @@ return devtools.toolbox.envelope.cljs$core$IFn$_invoke$arity$4(obj,header,style,
 }));
 
 (devtools.toolbox.envelope.cljs$core$IFn$_invoke$arity$4 = (function (obj,header,style,tag){
-return (new devtools.toolbox.t_devtools$toolbox13639(obj,header,style,tag,cljs.core.PersistentArrayMap.EMPTY));
+return (new devtools.toolbox.t_devtools$toolbox19428(obj,header,style,tag,cljs.core.PersistentArrayMap.EMPTY));
 }));
 
 (devtools.toolbox.envelope.cljs$lang$maxFixedArity = 4);

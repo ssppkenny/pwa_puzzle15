@@ -11,23 +11,23 @@ return details;
  * Throw an ex-info error.
  */
 cljs.tools.reader.impl.errors.throw_ex = (function cljs$tools$reader$impl$errors$throw_ex(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13569 = arguments.length;
-var i__5770__auto___13571 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___24374 = arguments.length;
+var i__5877__auto___24375 = (0);
 while(true){
-if((i__5770__auto___13571 < len__5769__auto___13569)){
-args__5775__auto__.push((arguments[i__5770__auto___13571]));
+if((i__5877__auto___24375 < len__5876__auto___24374)){
+args__5882__auto__.push((arguments[i__5877__auto___24375]));
 
-var G__13572 = (i__5770__auto___13571 + (1));
-i__5770__auto___13571 = G__13572;
+var G__24377 = (i__5877__auto___24375 + (1));
+i__5877__auto___24375 = G__24377;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((2) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((2)),(0),null)):null);
-return cljs.tools.reader.impl.errors.throw_ex.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((2) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((2)),(0),null)):null);
+return cljs.tools.reader.impl.errors.throw_ex.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5883__auto__);
 });
 
 (cljs.tools.reader.impl.errors.throw_ex.cljs$core$IFn$_invoke$arity$variadic = (function (rdr,ex_type,msg){
@@ -35,11 +35,11 @@ var details = cljs.tools.reader.impl.errors.ex_details(rdr,ex_type);
 var file = new cljs.core.Keyword(null,"file","file",-1269645878).cljs$core$IFn$_invoke$arity$1(details);
 var line = new cljs.core.Keyword(null,"line","line",212345235).cljs$core$IFn$_invoke$arity$1(details);
 var col = new cljs.core.Keyword(null,"col","col",-1959363084).cljs$core$IFn$_invoke$arity$1(details);
-var msg1 = (cljs.core.truth_(file)?[cljs.core.str.cljs$core$IFn$_invoke$arity$1(file)," "].join(''):null);
-var msg2 = (cljs.core.truth_(line)?["[line ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(line),", col ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(col),"]"].join(''):null);
-var msg3 = (cljs.core.truth_((function (){var or__5045__auto__ = msg1;
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var msg1 = (cljs.core.truth_(file)?(""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(file)+" "):null);
+var msg2 = (cljs.core.truth_(line)?(""+"[line "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(line)+", col "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(col)+"]"):null);
+var msg3 = (cljs.core.truth_((function (){var or__5142__auto__ = msg1;
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return msg2;
 }
@@ -51,13 +51,13 @@ throw cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2(full_msg,details);
 (cljs.tools.reader.impl.errors.throw_ex.cljs$lang$maxFixedArity = (2));
 
 /** @this {Function} */
-(cljs.tools.reader.impl.errors.throw_ex.cljs$lang$applyTo = (function (seq13376){
-var G__13377 = cljs.core.first(seq13376);
-var seq13376__$1 = cljs.core.next(seq13376);
-var G__13378 = cljs.core.first(seq13376__$1);
-var seq13376__$2 = cljs.core.next(seq13376__$1);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13377,G__13378,seq13376__$2);
+(cljs.tools.reader.impl.errors.throw_ex.cljs$lang$applyTo = (function (seq24174){
+var G__24175 = cljs.core.first(seq24174);
+var seq24174__$1 = cljs.core.next(seq24174);
+var G__24176 = cljs.core.first(seq24174__$1);
+var seq24174__$2 = cljs.core.next(seq24174__$1);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__24175,G__24176,seq24174__$2);
 }));
 
 /**
@@ -65,23 +65,23 @@ return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13377,G__13378
  * If rdr is an IndexingReader, additional information about column and line number is provided
  */
 cljs.tools.reader.impl.errors.reader_error = (function cljs$tools$reader$impl$errors$reader_error(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13577 = arguments.length;
-var i__5770__auto___13578 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___24385 = arguments.length;
+var i__5877__auto___24386 = (0);
 while(true){
-if((i__5770__auto___13578 < len__5769__auto___13577)){
-args__5775__auto__.push((arguments[i__5770__auto___13578]));
+if((i__5877__auto___24386 < len__5876__auto___24385)){
+args__5882__auto__.push((arguments[i__5877__auto___24386]));
 
-var G__13581 = (i__5770__auto___13578 + (1));
-i__5770__auto___13578 = G__13581;
+var G__24391 = (i__5877__auto___24386 + (1));
+i__5877__auto___24386 = G__24391;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((1) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((1)),(0),null)):null);
-return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((1) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((1)),(0),null)):null);
+return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5883__auto__);
 });
 
 (cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic = (function (rdr,msgs){
@@ -91,11 +91,11 @@ return cljs.tools.reader.impl.errors.throw_ex.cljs$core$IFn$_invoke$arity$variad
 (cljs.tools.reader.impl.errors.reader_error.cljs$lang$maxFixedArity = (1));
 
 /** @this {Function} */
-(cljs.tools.reader.impl.errors.reader_error.cljs$lang$applyTo = (function (seq13390){
-var G__13391 = cljs.core.first(seq13390);
-var seq13390__$1 = cljs.core.next(seq13390);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13391,seq13390__$1);
+(cljs.tools.reader.impl.errors.reader_error.cljs$lang$applyTo = (function (seq24188){
+var G__24189 = cljs.core.first(seq24188);
+var seq24188__$1 = cljs.core.next(seq24188);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__24189,seq24188__$1);
 }));
 
 /**
@@ -103,23 +103,23 @@ return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13391,seq13390
  * If rdr is an IndexingReader, additional information about column and line number is provided
  */
 cljs.tools.reader.impl.errors.illegal_arg_error = (function cljs$tools$reader$impl$errors$illegal_arg_error(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13583 = arguments.length;
-var i__5770__auto___13584 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___24396 = arguments.length;
+var i__5877__auto___24397 = (0);
 while(true){
-if((i__5770__auto___13584 < len__5769__auto___13583)){
-args__5775__auto__.push((arguments[i__5770__auto___13584]));
+if((i__5877__auto___24397 < len__5876__auto___24396)){
+args__5882__auto__.push((arguments[i__5877__auto___24397]));
 
-var G__13585 = (i__5770__auto___13584 + (1));
-i__5770__auto___13584 = G__13585;
+var G__24398 = (i__5877__auto___24397 + (1));
+i__5877__auto___24397 = G__24398;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((1) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((1)),(0),null)):null);
-return cljs.tools.reader.impl.errors.illegal_arg_error.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((1) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((1)),(0),null)):null);
+return cljs.tools.reader.impl.errors.illegal_arg_error.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5883__auto__);
 });
 
 (cljs.tools.reader.impl.errors.illegal_arg_error.cljs$core$IFn$_invoke$arity$variadic = (function (rdr,msgs){
@@ -129,11 +129,11 @@ return cljs.tools.reader.impl.errors.throw_ex.cljs$core$IFn$_invoke$arity$variad
 (cljs.tools.reader.impl.errors.illegal_arg_error.cljs$lang$maxFixedArity = (1));
 
 /** @this {Function} */
-(cljs.tools.reader.impl.errors.illegal_arg_error.cljs$lang$applyTo = (function (seq13401){
-var G__13402 = cljs.core.first(seq13401);
-var seq13401__$1 = cljs.core.next(seq13401);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13402,seq13401__$1);
+(cljs.tools.reader.impl.errors.illegal_arg_error.cljs$lang$applyTo = (function (seq24206){
+var G__24208 = cljs.core.first(seq24206);
+var seq24206__$1 = cljs.core.next(seq24206);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__24208,seq24206__$1);
 }));
 
 /**
@@ -141,23 +141,23 @@ return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13402,seq13401
  * If rdr is an IndexingReader, additional information about column and line number is provided
  */
 cljs.tools.reader.impl.errors.eof_error = (function cljs$tools$reader$impl$errors$eof_error(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13587 = arguments.length;
-var i__5770__auto___13588 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___24401 = arguments.length;
+var i__5877__auto___24402 = (0);
 while(true){
-if((i__5770__auto___13588 < len__5769__auto___13587)){
-args__5775__auto__.push((arguments[i__5770__auto___13588]));
+if((i__5877__auto___24402 < len__5876__auto___24401)){
+args__5882__auto__.push((arguments[i__5877__auto___24402]));
 
-var G__13589 = (i__5770__auto___13588 + (1));
-i__5770__auto___13588 = G__13589;
+var G__24403 = (i__5877__auto___24402 + (1));
+i__5877__auto___24402 = G__24403;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((1) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((1)),(0),null)):null);
-return cljs.tools.reader.impl.errors.eof_error.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((1) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((1)),(0),null)):null);
+return cljs.tools.reader.impl.errors.eof_error.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5883__auto__);
 });
 
 (cljs.tools.reader.impl.errors.eof_error.cljs$core$IFn$_invoke$arity$variadic = (function (rdr,msgs){
@@ -167,16 +167,16 @@ return cljs.tools.reader.impl.errors.throw_ex.cljs$core$IFn$_invoke$arity$variad
 (cljs.tools.reader.impl.errors.eof_error.cljs$lang$maxFixedArity = (1));
 
 /** @this {Function} */
-(cljs.tools.reader.impl.errors.eof_error.cljs$lang$applyTo = (function (seq13410){
-var G__13411 = cljs.core.first(seq13410);
-var seq13410__$1 = cljs.core.next(seq13410);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13411,seq13410__$1);
+(cljs.tools.reader.impl.errors.eof_error.cljs$lang$applyTo = (function (seq24217){
+var G__24218 = cljs.core.first(seq24217);
+var seq24217__$1 = cljs.core.next(seq24217);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__24218,seq24217__$1);
 }));
 
 cljs.tools.reader.impl.errors.throw_eof_delimited = (function cljs$tools$reader$impl$errors$throw_eof_delimited(var_args){
-var G__13438 = arguments.length;
-switch (G__13438) {
+var G__24234 = arguments.length;
+switch (G__24234) {
 case 4:
 return cljs.tools.reader.impl.errors.throw_eof_delimited.cljs$core$IFn$_invoke$arity$4((arguments[(0)]),(arguments[(1)]),(arguments[(2)]),(arguments[(3)]));
 
@@ -186,7 +186,7 @@ return cljs.tools.reader.impl.errors.throw_eof_delimited.cljs$core$IFn$_invoke$a
 
 break;
 default:
-throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(arguments.length)].join('')));
+throw (new Error(["Invalid arity: ",arguments.length].join("")));
 
 }
 });
@@ -196,13 +196,13 @@ return cljs.tools.reader.impl.errors.throw_eof_delimited.cljs$core$IFn$_invoke$a
 }));
 
 (cljs.tools.reader.impl.errors.throw_eof_delimited.cljs$core$IFn$_invoke$arity$5 = (function (rdr,kind,line,column,n){
-return cljs.tools.reader.impl.errors.eof_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["Unexpected EOF while reading ",(cljs.core.truth_(n)?["item ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(n)," of "].join(''):null),cljs.core.name(kind),(cljs.core.truth_(line)?[", starting at line ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(line)," and column ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(column)].join(''):null),"."], 0));
+return cljs.tools.reader.impl.errors.eof_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["Unexpected EOF while reading ",(cljs.core.truth_(n)?(""+"item "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(n)+" of "):null),cljs.core.name(kind),(cljs.core.truth_(line)?(""+", starting at line "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(line)+" and column "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(column)):null),"."], 0));
 }));
 
 (cljs.tools.reader.impl.errors.throw_eof_delimited.cljs$lang$maxFixedArity = 5);
 
 cljs.tools.reader.impl.errors.throw_odd_map = (function cljs$tools$reader$impl$errors$throw_odd_map(rdr,line,col,elements){
-return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["The map literal starting with ",cljs.tools.reader.impl.inspect.inspect.cljs$core$IFn$_invoke$arity$1(cljs.core.first(elements)),(cljs.core.truth_(line)?[" on line ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(line)," column ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(col)].join(''):null)," contains ",cljs.core.count(elements)," form(s). Map literals must contain an even number of forms."], 0));
+return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["The map literal starting with ",cljs.tools.reader.impl.inspect.inspect.cljs$core$IFn$_invoke$arity$1(cljs.core.first(elements)),(cljs.core.truth_(line)?(""+" on line "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(line)+" column "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(col)):null)," contains ",cljs.core.count(elements)," form(s). Map literals must contain an even number of forms."], 0));
 });
 cljs.tools.reader.impl.errors.throw_invalid_number = (function cljs$tools$reader$impl$errors$throw_invalid_number(rdr,token){
 return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["Invalid number: ",token,"."], 0));
@@ -229,29 +229,29 @@ cljs.tools.reader.impl.errors.throw_unmatch_delimiter = (function cljs$tools$rea
 return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["Unmatched delimiter ",ch,"."], 0));
 });
 cljs.tools.reader.impl.errors.throw_eof_reading = (function cljs$tools$reader$impl$errors$throw_eof_reading(var_args){
-var args__5775__auto__ = [];
-var len__5769__auto___13598 = arguments.length;
-var i__5770__auto___13599 = (0);
+var args__5882__auto__ = [];
+var len__5876__auto___24414 = arguments.length;
+var i__5877__auto___24415 = (0);
 while(true){
-if((i__5770__auto___13599 < len__5769__auto___13598)){
-args__5775__auto__.push((arguments[i__5770__auto___13599]));
+if((i__5877__auto___24415 < len__5876__auto___24414)){
+args__5882__auto__.push((arguments[i__5877__auto___24415]));
 
-var G__13600 = (i__5770__auto___13599 + (1));
-i__5770__auto___13599 = G__13600;
+var G__24416 = (i__5877__auto___24415 + (1));
+i__5877__auto___24415 = G__24416;
 continue;
 } else {
 }
 break;
 }
 
-var argseq__5776__auto__ = ((((2) < args__5775__auto__.length))?(new cljs.core.IndexedSeq(args__5775__auto__.slice((2)),(0),null)):null);
-return cljs.tools.reader.impl.errors.throw_eof_reading.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5776__auto__);
+var argseq__5883__auto__ = ((((2) < args__5882__auto__.length))?(new cljs.core.IndexedSeq(args__5882__auto__.slice((2)),(0),null)):null);
+return cljs.tools.reader.impl.errors.throw_eof_reading.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5883__auto__);
 });
 
 (cljs.tools.reader.impl.errors.throw_eof_reading.cljs$core$IFn$_invoke$arity$variadic = (function (rdr,kind,start){
-var init = (function (){var G__13466 = kind;
-var G__13466__$1 = (((G__13466 instanceof cljs.core.Keyword))?G__13466.fqn:null);
-switch (G__13466__$1) {
+var init = (function (){var G__24273 = kind;
+var G__24273__$1 = (((G__24273 instanceof cljs.core.Keyword))?G__24273.fqn:null);
+switch (G__24273__$1) {
 case "regex":
 return "#\"";
 
@@ -261,7 +261,7 @@ return "\"";
 
 break;
 default:
-throw (new Error(["No matching clause: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__13466__$1)].join('')));
+throw (new Error((""+"No matching clause: "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__24273__$1))));
 
 }
 })();
@@ -271,13 +271,13 @@ return cljs.tools.reader.impl.errors.eof_error.cljs$core$IFn$_invoke$arity$varia
 (cljs.tools.reader.impl.errors.throw_eof_reading.cljs$lang$maxFixedArity = (2));
 
 /** @this {Function} */
-(cljs.tools.reader.impl.errors.throw_eof_reading.cljs$lang$applyTo = (function (seq13462){
-var G__13463 = cljs.core.first(seq13462);
-var seq13462__$1 = cljs.core.next(seq13462);
-var G__13464 = cljs.core.first(seq13462__$1);
-var seq13462__$2 = cljs.core.next(seq13462__$1);
-var self__5754__auto__ = this;
-return self__5754__auto__.cljs$core$IFn$_invoke$arity$variadic(G__13463,G__13464,seq13462__$2);
+(cljs.tools.reader.impl.errors.throw_eof_reading.cljs$lang$applyTo = (function (seq24264){
+var G__24265 = cljs.core.first(seq24264);
+var seq24264__$1 = cljs.core.next(seq24264);
+var G__24266 = cljs.core.first(seq24264__$1);
+var seq24264__$2 = cljs.core.next(seq24264__$1);
+var self__5861__auto__ = this;
+return self__5861__auto__.cljs$core$IFn$_invoke$arity$variadic(G__24265,G__24266,seq24264__$2);
 }));
 
 cljs.tools.reader.impl.errors.throw_invalid_unicode_char = (function cljs$tools$reader$impl$errors$throw_invalid_unicode_char(rdr,token){
@@ -314,7 +314,7 @@ cljs.tools.reader.impl.errors.throw_single_colon = (function cljs$tools$reader$i
 return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["A single colon is not a valid keyword."], 0));
 });
 cljs.tools.reader.impl.errors.throw_bad_metadata = (function cljs$tools$reader$impl$errors$throw_bad_metadata(rdr,x){
-return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["Metadata cannot be ",cljs.tools.reader.impl.inspect.inspect.cljs$core$IFn$_invoke$arity$1(x),". Metadata must be a Symbol, Keyword, String or Map."], 0));
+return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["Metadata cannot be ",cljs.tools.reader.impl.inspect.inspect.cljs$core$IFn$_invoke$arity$1(x),". Metadata must be a Symbol, Keyword, String, Map or Vector."], 0));
 });
 cljs.tools.reader.impl.errors.throw_bad_metadata_target = (function cljs$tools$reader$impl$errors$throw_bad_metadata_target(rdr,target){
 return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["Metadata can not be applied to ",cljs.tools.reader.impl.inspect.inspect.cljs$core$IFn$_invoke$arity$1(target),". ","Metadata can only be applied to IMetas."], 0));
@@ -336,32 +336,32 @@ return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$va
 });
 cljs.tools.reader.impl.errors.duplicate_keys_error = (function cljs$tools$reader$impl$errors$duplicate_keys_error(msg,coll){
 var duplicates = (function cljs$tools$reader$impl$errors$duplicate_keys_error_$_duplicates(seq){
-var iter__5523__auto__ = (function cljs$tools$reader$impl$errors$duplicate_keys_error_$_duplicates_$_iter__13545(s__13546){
+var iter__5628__auto__ = (function cljs$tools$reader$impl$errors$duplicate_keys_error_$_duplicates_$_iter__24334(s__24335){
 return (new cljs.core.LazySeq(null,(function (){
-var s__13546__$1 = s__13546;
+var s__24335__$1 = s__24335;
 while(true){
-var temp__5804__auto__ = cljs.core.seq(s__13546__$1);
-if(temp__5804__auto__){
-var s__13546__$2 = temp__5804__auto__;
-if(cljs.core.chunked_seq_QMARK_(s__13546__$2)){
-var c__5521__auto__ = cljs.core.chunk_first(s__13546__$2);
-var size__5522__auto__ = cljs.core.count(c__5521__auto__);
-var b__13548 = cljs.core.chunk_buffer(size__5522__auto__);
-if((function (){var i__13547 = (0);
+var temp__5825__auto__ = cljs.core.seq(s__24335__$1);
+if(temp__5825__auto__){
+var s__24335__$2 = temp__5825__auto__;
+if(cljs.core.chunked_seq_QMARK_(s__24335__$2)){
+var c__5626__auto__ = cljs.core.chunk_first(s__24335__$2);
+var size__5627__auto__ = cljs.core.count(c__5626__auto__);
+var b__24337 = cljs.core.chunk_buffer(size__5627__auto__);
+if((function (){var i__24336 = (0);
 while(true){
-if((i__13547 < size__5522__auto__)){
-var vec__13550 = cljs.core._nth(c__5521__auto__,i__13547);
-var id = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__13550,(0),null);
-var freq = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__13550,(1),null);
+if((i__24336 < size__5627__auto__)){
+var vec__24342 = cljs.core._nth(c__5626__auto__,i__24336);
+var id = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__24342,(0),null);
+var freq = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__24342,(1),null);
 if((freq > (1))){
-cljs.core.chunk_append(b__13548,id);
+cljs.core.chunk_append(b__24337,id);
 
-var G__13620 = (i__13547 + (1));
-i__13547 = G__13620;
+var G__24431 = (i__24336 + (1));
+i__24336 = G__24431;
 continue;
 } else {
-var G__13621 = (i__13547 + (1));
-i__13547 = G__13621;
+var G__24432 = (i__24336 + (1));
+i__24336 = G__24432;
 continue;
 }
 } else {
@@ -370,19 +370,19 @@ return true;
 break;
 }
 })()){
-return cljs.core.chunk_cons(cljs.core.chunk(b__13548),cljs$tools$reader$impl$errors$duplicate_keys_error_$_duplicates_$_iter__13545(cljs.core.chunk_rest(s__13546__$2)));
+return cljs.core.chunk_cons(cljs.core.chunk(b__24337),cljs$tools$reader$impl$errors$duplicate_keys_error_$_duplicates_$_iter__24334(cljs.core.chunk_rest(s__24335__$2)));
 } else {
-return cljs.core.chunk_cons(cljs.core.chunk(b__13548),null);
+return cljs.core.chunk_cons(cljs.core.chunk(b__24337),null);
 }
 } else {
-var vec__13554 = cljs.core.first(s__13546__$2);
-var id = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__13554,(0),null);
-var freq = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__13554,(1),null);
+var vec__24355 = cljs.core.first(s__24335__$2);
+var id = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__24355,(0),null);
+var freq = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__24355,(1),null);
 if((freq > (1))){
-return cljs.core.cons(id,cljs$tools$reader$impl$errors$duplicate_keys_error_$_duplicates_$_iter__13545(cljs.core.rest(s__13546__$2)));
+return cljs.core.cons(id,cljs$tools$reader$impl$errors$duplicate_keys_error_$_duplicates_$_iter__24334(cljs.core.rest(s__24335__$2)));
 } else {
-var G__13622 = cljs.core.rest(s__13546__$2);
-s__13546__$1 = G__13622;
+var G__24437 = cljs.core.rest(s__24335__$2);
+s__24335__$1 = G__24437;
 continue;
 }
 }
@@ -393,13 +393,13 @@ break;
 }
 }),null,null));
 });
-return iter__5523__auto__(cljs.core.frequencies(seq));
+return iter__5628__auto__(cljs.core.frequencies(seq));
 });
 var dups = duplicates(coll);
 return cljs.core.apply.cljs$core$IFn$_invoke$arity$5(cljs.core.str,msg,(((cljs.core.count(dups) > (1)))?"s":null),": ",cljs.core.interpose.cljs$core$IFn$_invoke$arity$2(", ",dups));
 });
 cljs.tools.reader.impl.errors.throw_dup_keys = (function cljs$tools$reader$impl$errors$throw_dup_keys(rdr,kind,ks){
-return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.tools.reader.impl.errors.duplicate_keys_error([clojure.string.capitalize(cljs.core.name(kind))," literal contains duplicate key"].join(''),ks)], 0));
+return cljs.tools.reader.impl.errors.reader_error.cljs$core$IFn$_invoke$arity$variadic(rdr,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.tools.reader.impl.errors.duplicate_keys_error((""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(clojure.string.capitalize(cljs.core.name(kind)))+" literal contains duplicate key"),ks)], 0));
 });
 cljs.tools.reader.impl.errors.throw_eof_error = (function cljs$tools$reader$impl$errors$throw_eof_error(rdr,line){
 if(cljs.core.truth_(line)){

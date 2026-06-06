@@ -7,16 +7,16 @@ return (typeof Promise !== 'undefined');
 });
 devtools.async.fixed_chrome_version_for_async = "65.0.3321";
 devtools.async.needed_QMARK_ = (function devtools$async$needed_QMARK_(){
-return cljs.core.not((function (){var and__5043__auto__ = devtools.async.goog$module$goog$labs$userAgent$browser.isChrome();
-if(cljs.core.truth_(and__5043__auto__)){
+return cljs.core.not((function (){var and__5140__auto__ = devtools.async.goog$module$goog$labs$userAgent$browser.isChrome();
+if(cljs.core.truth_(and__5140__auto__)){
 return devtools.async.goog$module$goog$labs$userAgent$browser.isVersionOrHigher(devtools.async.fixed_chrome_version_for_async);
 } else {
-return and__5043__auto__;
+return and__5140__auto__;
 }
 })());
 });
 devtools.async.get_not_needed_message = (function devtools$async$get_not_needed_message(){
-return ["cljs-devtools: the :async feature is no longer needed since Chrome ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(devtools.async.fixed_chrome_version_for_async),", ","see https://github.com/binaryage/cljs-devtools/issues/20"].join('');
+return (""+"cljs-devtools: the :async feature is no longer needed since Chrome "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(devtools.async.fixed_chrome_version_for_async)+", "+"see https://github.com/binaryage/cljs-devtools/issues/20");
 });
 devtools.async._STAR_installed_STAR_ = false;
 devtools.async._STAR_original_set_immediate_STAR_ = null;
@@ -26,12 +26,12 @@ throw e;
 }),(0));
 });
 devtools.async.promise_based_set_immediate = (function devtools$async$promise_based_set_immediate(callback){
-var o__7908__auto___9117 = (function (){var o__7908__auto___9117 = (function (){var o__7908__auto___9117 = Promise;
-return (o__7908__auto___9117["resolve"]).call(o__7908__auto___9117);
+var o__12109__auto___13146 = (function (){var o__12109__auto___13146 = (function (){var o__12109__auto___13146 = Promise;
+return (o__12109__auto___13146["resolve"]).call(o__12109__auto___13146);
 })();
-return (o__7908__auto___9117["then"]).call(o__7908__auto___9117,callback);
+return (o__12109__auto___13146["then"]).call(o__12109__auto___13146,callback);
 })();
-(o__7908__auto___9117["catch"]).call(o__7908__auto___9117,devtools.async.rethrow_outside_promise);
+(o__12109__auto___13146["catch"]).call(o__12109__auto___13146,devtools.async.rethrow_outside_promise);
 
 return null;
 });
@@ -52,14 +52,14 @@ return null;
 } else {
 (devtools.async._STAR_installed_STAR_ = true);
 
-var G__9104_9122 = Error;
-var target__7931__auto___9123 = G__9104_9122;
-if(cljs.core.truth_(target__7931__auto___9123)){
+var G__13138_13149 = Error;
+var target__12155__auto___13150 = G__13138_13149;
+if(cljs.core.truth_(target__12155__auto___13150)){
 } else {
-throw (new Error(["Assert failed: ",["unable to locate object path ",null," in ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__9104_9122)].join(''),"\n","target__7931__auto__"].join('')));
+throw (new Error((""+"Assert failed: "+cljs.core.str.cljs$core$IFn$_invoke$arity$1((""+"unable to locate object path "+" in "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__13138_13149)))+"\n"+"target__12155__auto__")));
 }
 
-(target__7931__auto___9123["stackTraceLimit"] = Infinity);
+(target__12155__auto___13150["stackTraceLimit"] = Infinity);
 
 
 devtools.async.install_async_set_immediate_BANG_();

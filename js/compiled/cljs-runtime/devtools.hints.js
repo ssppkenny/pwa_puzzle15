@@ -10,9 +10,9 @@ devtools.hints.set_processed_errors_BANG_ = (function devtools$hints$set_process
 return cljs.core.vreset_BANG_(devtools.hints.processed_errors,val);
 });
 devtools.hints.get_processed_errors_BANG_ = (function devtools$hints$get_processed_errors_BANG_(){
-var temp__5802__auto__ = cljs.core.deref(devtools.hints.processed_errors);
-if(cljs.core.truth_(temp__5802__auto__)){
-var val = temp__5802__auto__;
+var temp__5823__auto__ = cljs.core.deref(devtools.hints.processed_errors);
+if(cljs.core.truth_(temp__5823__auto__)){
+var val = temp__5823__auto__;
 return val;
 } else {
 if((typeof WeakSet !== 'undefined')){
@@ -38,9 +38,9 @@ xhr.send();
 return devtools.hints.empty_as_nil(xhr.responseText);
 });
 devtools.hints.retrieve_javascript_source = (function devtools$hints$retrieve_javascript_source(where){
-var reader = (function (){var or__5045__auto__ = devtools.prefs.pref(new cljs.core.Keyword(null,"file-reader","file-reader",-450847664));
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var reader = (function (){var or__5142__auto__ = devtools.prefs.pref(new cljs.core.Keyword(null,"file-reader","file-reader",-450847664));
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return devtools.hints.ajax_reader;
 }
@@ -56,7 +56,7 @@ return content;
 } else {
 var prev_line_number = (line_number - (1));
 var prev_line = devtools.hints.get_line(lines,prev_line_number);
-var new_content = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(prev_line),"\n",cljs.core.str.cljs$core$IFn$_invoke$arity$1(content)].join('');
+var new_content = (""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(prev_line)+"\n"+cljs.core.str.cljs$core$IFn$_invoke$arity$1(content));
 return (devtools.hints.extend_content.cljs$core$IFn$_invoke$arity$4 ? devtools.hints.extend_content.cljs$core$IFn$_invoke$arity$4(new_content,lines,prev_line_number,min_length) : devtools.hints.extend_content.call(null,new_content,lines,prev_line_number,min_length));
 }
 });
@@ -64,16 +64,16 @@ devtools.hints.mark_call_closed_at_column = (function devtools$hints$mark_call_c
 var n = (column - (1));
 var prefix = line.substring((0),n);
 var postfix = line.substring(n);
-return [cljs.core.str.cljs$core$IFn$_invoke$arity$1(prefix)," <<< \u2622 NULL \u2622 <<< ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(postfix)].join('');
+return (""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(prefix)+" <<< \u2622 NULL \u2622 <<< "+cljs.core.str.cljs$core$IFn$_invoke$arity$1(postfix));
 });
 devtools.hints.mark_null_call_site_location = (function devtools$hints$mark_null_call_site_location(file,line_number,column){
 var content = devtools.hints.retrieve_javascript_source(file);
 var lines = content.split("\n");
 var line = devtools.hints.get_line(lines,line_number);
 var marked_line = devtools.hints.mark_call_closed_at_column(line,column);
-var min_length = (function (){var or__5045__auto__ = devtools.prefs.pref(new cljs.core.Keyword(null,"sanity-hint-min-length","sanity-hint-min-length",104958154));
-if(cljs.core.truth_(or__5045__auto__)){
-return or__5045__auto__;
+var min_length = (function (){var or__5142__auto__ = devtools.prefs.pref(new cljs.core.Keyword(null,"sanity-hint-min-length","sanity-hint-min-length",104958154));
+if(cljs.core.truth_(or__5142__auto__)){
+return or__5142__auto__;
 } else {
 return (128);
 }
@@ -95,27 +95,27 @@ devtools.hints.error_object_sense = (function devtools$hints$error_object_sense(
 try{var native_stack_trace = error.stack;
 var stack_trace = devtools.hints.parse_stacktrace(native_stack_trace);
 var top_item = cljs.core.second(stack_trace);
-var map__9224 = top_item;
-var map__9224__$1 = cljs.core.__destructure_map(map__9224);
-var file = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__9224__$1,new cljs.core.Keyword(null,"file","file",-1269645878));
-var line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__9224__$1,new cljs.core.Keyword(null,"line","line",212345235));
-var column = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__9224__$1,new cljs.core.Keyword(null,"column","column",2078222095));
+var map__13288 = top_item;
+var map__13288__$1 = cljs.core.__destructure_map(map__13288);
+var file = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__13288__$1,new cljs.core.Keyword(null,"file","file",-1269645878));
+var line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__13288__$1,new cljs.core.Keyword(null,"line","line",212345235));
+var column = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__13288__$1,new cljs.core.Keyword(null,"column","column",2078222095));
 return devtools.hints.make_sense_of_the_error(error.message,file,line,column);
-}catch (e9223){var _e = e9223;
+}catch (e13287){var _e = e13287;
 return false;
 }});
 devtools.hints.type_error_to_string = (function devtools$hints$type_error_to_string(self){
-var temp__5802__auto___9238 = devtools.hints.get_processed_errors_BANG_();
-if(cljs.core.truth_(temp__5802__auto___9238)){
-var seen_errors_9239 = temp__5802__auto___9238;
-if(cljs.core.truth_(seen_errors_9239.has(self))){
+var temp__5823__auto___13323 = devtools.hints.get_processed_errors_BANG_();
+if(cljs.core.truth_(temp__5823__auto___13323)){
+var seen_errors_13324 = temp__5823__auto___13323;
+if(cljs.core.truth_(seen_errors_13324.has(self))){
 } else {
-seen_errors_9239.add(self);
+seen_errors_13324.add(self);
 
-var temp__5804__auto___9243 = devtools.hints.error_object_sense(self);
-if(cljs.core.truth_(temp__5804__auto___9243)){
-var sense_9244 = temp__5804__auto___9243;
-(self.message = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(self.message),", a sanity hint:\n",cljs.core.str.cljs$core$IFn$_invoke$arity$1(sense_9244)].join(''));
+var temp__5825__auto___13328 = devtools.hints.error_object_sense(self);
+if(cljs.core.truth_(temp__5825__auto___13328)){
+var sense_13329 = temp__5825__auto___13328;
+(self.message = (""+cljs.core.str.cljs$core$IFn$_invoke$arity$1(self.message)+", a sanity hint:\n"+cljs.core.str.cljs$core$IFn$_invoke$arity$1(sense_13329)));
 } else {
 }
 }
@@ -127,9 +127,9 @@ return devtools.hints._STAR_original_type_error_prototype_to_string_STAR_.call(s
 devtools.hints.global_error_handler = (function devtools$hints$global_error_handler(message,url,line,column,error){
 var res = (cljs.core.truth_(devtools.hints._STAR_original_global_error_handler_STAR_)?devtools.hints._STAR_original_global_error_handler_STAR_.call(null,message,url,line,column,error):null);
 if(cljs.core.not(res)){
-var temp__5804__auto__ = devtools.hints.error_object_sense(error);
-if(cljs.core.truth_(temp__5804__auto__)){
-var sense = temp__5804__auto__;
+var temp__5825__auto__ = devtools.hints.error_object_sense(error);
+if(cljs.core.truth_(temp__5825__auto__)){
+var sense = temp__5825__auto__;
 devtools.context.get_console.call(null).info("A sanity hint for incoming uncaught error:\n",sense);
 
 return false;
